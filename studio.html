@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>NEURAL LAB // Studio de Publication Sécurisé</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script defer src="./js/security.js"></script>
+  <script defer src="./js/studio.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="./index.html">
+        <div class="brand-mark">NL</div>
+        <div class="brand-text">
+          <strong>NEURAL LAB · STUDIO</strong>
+          <span>ÉDITEUR LOCAL ZÉRO-XSS</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <a class="btn btn-sm" href="./index.html">← Retour au Blog</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="studio-grid">
+      <form class="studio-panel" id="studio-form">
+        <div class="security-ribbon">🛡️ ÉDITION LOCALE SANS BACKEND EXPOSÉ</div>
+        <h2>Rédiger un nouvel article ou prompt</h2>
+
+        <div class="field">
+          <label for="st-title">Titre de l'article</label>
+          <input class="input" id="st-title" type="text" required maxlength="140" placeholder="Ex: Sécuriser son serveur MCP local avec Tailscale" />
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="st-cat">Catégorie</label>
+            <select class="input" id="st-cat">
+              <option value="Prompts">Prompts</option>
+              <option value="Agents IA">Agents IA</option>
+              <option value="Cybersécurité">Cybersécurité</option>
+              <option value="Modèles IA">Modèles IA</option>
+              <option value="Conseils">Conseils</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="st-level">Niveau</label>
+            <select class="input" id="st-level">
+              <option value="Débutant">Débutant</option>
+              <option value="Intermédiaire" selected>Intermédiaire</option>
+              <option value="Avancé">Avancé</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="st-tags">Mots-clés (séparés par des virgules)</label>
+          <input class="input" id="st-tags" type="text" placeholder="Ex: Agents, MCP, Sécurité, Prompt" />
+        </div>
+
+        <div class="field">
+          <label for="st-summary">Résumé accrocheur</label>
+          <textarea class="textarea" id="st-summary" required maxlength="320" placeholder="Résumé court affiché sur la carte du blog..."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="st-body">Contenu (un paragraphe par ligne vide ; préfixe « ## » pour un titre, « - » pour une puce)</label>
+          <textarea class="textarea textarea-mono" id="st-body" required placeholder="Introduction claire...&#10;&#10;## 1. Point clé&#10;- Premier conseil&#10;- Second conseil"></textarea>
+        </div>
+
+        <div class="field">
+          <label for="st-prompt">Prompt prêt à copier (optionnel)</label>
+          <textarea class="textarea textarea-mono" id="st-prompt" placeholder="Collez ici un prompt structuré à proposer avec un bouton Copier..."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="st-callout">Alerte Cybersécurité / Conseil Pro (optionnel)</label>
+          <input class="input" id="st-callout" type="text" placeholder="Ex: Ne stockez jamais vos clés API en clair dans le dépôt Git." />
+        </div>
+
+        <div class="nav-actions">
+          <button class="btn btn-primary" type="submit">✓ Enregistrer en prévisualisation</button>
+          <button class="btn" type="button" id="btn-export-json">⬇ Télécharger articles.json complet</button>
+          <button class="btn btn-ghost" type="button" id="btn-clear-drafts">🗑 Vider brouillons</button>
+        </div>
+      </form>
+
+      <section class="studio-panel" aria-label="Aperçu temps réel sécurisé">
+        <h2>Aperçu temps réel (Rendu DOM sécurisé)</h2>
+        <div id="studio-preview-card"></div>
+        <div id="studio-preview-body"></div>
+      </section>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

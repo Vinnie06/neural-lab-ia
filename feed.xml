@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Neural Lab — IA, Prompts, Agents &amp; Cybersécurité</title>
+    <link>https://vinnie06.github.io/neural-lab-ia/</link>
+    <atom:link href="https://vinnie06.github.io/neural-lab-ia/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Guides pratiques IA, prompts prêts à copier, comparatif modèles LLM, agents IA MCP et cybersécurité IA en français.</description>
+    <language>fr-fr</language>
+    <lastBuildDate>Sat, 19 Dec 2026 10:32:20 +0000</lastBuildDate>
+    <item>
+      <title>Architecture Multi-Agents &amp; MCP : comment concevoir des agents IA fiables en production</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/architecture-multi-agents-mcp-2026.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/architecture-multi-agents-mcp-2026.html</guid>
+      <category>Agents IA</category>
+      <description>Pourquoi les agents autonomes sans garde-fous échouent en entreprise — et comment structurer un orchestrateur avec le protocole MCP, des droits minimaux et des points de validation humaine.</description>
+    </item>
+    <item>
+      <title>Les 10 meilleurs prompts IA (ChatGPT, Claude, Gemini) pour booster votre travail au quotidien</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/meilleurs-prompts-ia-gratuits-chatgpt-claude-gemini-2026.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/meilleurs-prompts-ia-gratuits-chatgpt-claude-gemini-2026.html</guid>
+      <category>Prompts</category>
+      <description>Une sélection prête à copier des meilleurs prompts en français pour rédiger des emails professionnels, résumer un PDF, préparer un entretien, coder plus vite et apprendre un nouveau sujet.</description>
+    </item>
+    <item>
+      <title>Cybersécurité IA : défendre vos apps contre l&#x27;Injection de Prompt et les fuites de clés API</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/securiser-applications-ia-owasp-llm.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/securiser-applications-ia-owasp-llm.html</guid>
+      <category>Cybersécurité</category>
+      <description>Checklist concrète issue de l&#x27;OWASP Top 10 pour LLM : bloquer les injections indirectes, protéger vos clés API dans .env et verrouiller vos interfaces web avec une CSP stricte.</description>
+    </item>
+    <item>
+      <title>Guide Débutant Intelligence Artificielle 2026 : par où commencer gratuitement et en sécurité</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/guide-debutant-ia-generative-2026-outils-gratuits.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/guide-debutant-ia-generative-2026-outils-gratuits.html</guid>
+      <category>Conseils</category>
+      <description>Comprendre simplement les modèles IA (LLM), les agents autonomes, les meilleurs outils gratuits pour démarrer et les 5 règles de sécurité indispensables pour protéger vos données personnelles.</description>
+    </item>
+    <item>
+      <title>Méthode C.R.A.F.T. : structurer des prompts qui produisent du résultat du premier coup</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/methode-craft-prompts-haute-precision.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/methode-craft-prompts-haute-precision.html</guid>
+      <category>Prompts</category>
+      <description>Fini les réponses génériques : découvrez le cadre en 5 blocs (Contexte, Rôle, Action, Format, Tests/Contraintes) avec un modèle copiable et réutilisable pour tous vos projets.</description>
+    </item>
+    <item>
+      <title>Gemini, Claude, GPT, Mistral ou Ollama local : quel modèle IA choisir selon votre usage ?</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/choisir-bon-modele-ia-2026-cloud-vs-local.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/choisir-bon-modele-ia-2026-cloud-vs-local.html</guid>
+      <category>Modèles IA</category>
+      <description>Arrêtez de tout envoyer au même modèle : découvrez la stratégie hybride qui combine modèles rapides, modèles de raisonnement et LLM locaux privés via Ollama.</description>
+    </item>
+    <item>
+      <title>Faire tourner une IA 100 % locale avec Ollama : confidentialité totale et zéro abonnement</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/ia-locale-privee-ollama-securite.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/ia-locale-privee-ollama-securite.html</guid>
+      <category>Cybersécurité</category>
+      <description>Comment déployer des modèles performants directement sur votre PC Windows pour traiter des documents sensibles (contrats, factures, code privé) sans qu&#x27;un seul octet ne quitte votre machine.</description>
+    </item>
+    <item>
+      <title>Créer une chaîne éditoriale IA avec Agent de Contrôle Qualité anti-doublons</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/automatiser-veille-contenu-agents-qualite.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/automatiser-veille-contenu-agents-qualite.html</guid>
+      <category>Agents IA</category>
+      <description>Générer du contenu automatiquement sans surveiller la qualité détruit la crédibilité d&#x27;un site. Voici comment séparer l&#x27;Agent Rédacteur de l&#x27;Agent Contrôleur avec verrou de sécurité.</description>
+    </item>
+    <item>
+      <title>7 habitudes concrètes pour gagner 5 heures par semaine avec l&#x27;IA (sans perdre son esprit critique)</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/conseils-productivite-ia-quotidien-sans-dependance.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/conseils-productivite-ia-quotidien-sans-dependance.html</guid>
+      <category>Conseils</category>
+      <description>Les meilleures pratiques terrain pour transformer l&#x27;IA en véritable copilote de travail : bibliothèque de prompts, relecture inversée et hygiène cognitive.</description>
+    </item>
+    <item>
+      <title>Le Prompt « Red-Team Express » pour auditer votre code web avant mise en ligne</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/prompt-audit-code-securite-express.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/prompt-audit-code-securite-express.html</guid>
+      <category>Prompts</category>
+      <description>Un prompt spécialisé AppSec à lancer avant chaque déploiement pour débusquer les failles XSS, secrets exposés, CORS trop permissifs et contrôles d&#x27;accès manquants.</description>
+    </item>
+  </channel>
+</rss>

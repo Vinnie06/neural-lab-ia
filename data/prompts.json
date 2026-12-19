@@ -1,0 +1,56 @@
+[
+  {
+    "id": "prm-appsec-audit",
+    "title": "Audit Cybersécurité Pré-Déploiement",
+    "category": "Cybersécurité",
+    "model": "Claude 4 / Gemini 2.5 Pro",
+    "difficulty": "Avancé",
+    "description": "Passe un fichier ou un dépôt au crible OWASP (XSS, secrets, auth, CSP) sans faux positifs.",
+    "prompt": "Agis comme un ingénieur AppSec senior. Analyse le code ci-dessous et identifie uniquement les vulnérabilités exploitables (secrets en dur, XSS/innerHTML, injections SQL/shell, failles d'authentification, en-têtes HTTP manquants). Pour chaque point : Sévérité, Ligne exacte, Impact réel, Correctif minimal prêt à appliquer."
+  },
+  {
+    "id": "prm-agent-architect",
+    "title": "Conception d'Agent IA & Outils MCP",
+    "category": "Agents IA",
+    "model": "Claude 4 / GPT-5",
+    "difficulty": "Avancé",
+    "description": "Définit l'architecture complète d'un agent métier avec périmètre strict et validation humaine.",
+    "prompt": "Tu es architecte systèmes IA. Conçois un agent pour automatiser [TÂCHE]. Précise : 1) Les outils en lecture seule vs écriture (schéma MCP), 2) Les garde-fous et points de validation humaine obligatoires, 3) La gestion des erreurs et timeouts, 4) Les métriques pour mesurer la fiabilité en production."
+  },
+  {
+    "id": "prm-craft-master",
+    "title": "Générateur de Prompt C.R.A.F.T.",
+    "category": "Prompts",
+    "model": "Tous modèles",
+    "difficulty": "Débutant",
+    "description": "Transforme une idée vague en un prompt professionnel ultra-structuré en 10 secondes.",
+    "prompt": "Transforme mon besoin brut en un prompt d'élite selon la méthode C.R.A.F.T. (Contexte, Rôle, Action, Format, Contraintes). Supprime toute ambiguïté, ajoute des critères de qualité vérifiables et propose-moi directement la version finale prête à copier. Mon besoin : [DÉCRIVEZ VOTRE BESOIN]."
+  },
+  {
+    "id": "prm-prompt-injection-test",
+    "title": "Test de Résilience Anti-Injection de Prompt",
+    "category": "Cybersécurité",
+    "model": "Gemini 2.5 Pro / Claude 4",
+    "difficulty": "Intermédiaire",
+    "description": "Évalue la robustesse d'un prompt système contre les détournements et fuites d'instructions.",
+    "prompt": "Voici le prompt système de mon assistant IA : [COLLER PROMPT]. Agis comme un auditeur Red-Team défensif : identifie 5 faiblesses potentielles (fuite d'instructions système, contournement de rôle, injection indirecte via document externe) puis réécris le prompt système en version durcie avec délimitation stricte des données non fiables."
+  },
+  {
+    "id": "prm-ui-ux-director",
+    "title": "Directeur Artistique UI/UX Web Premium",
+    "category": "Conseils",
+    "model": "Claude 4 / Gemini 2.5 Pro",
+    "difficulty": "Intermédiaire",
+    "description": "Produit un système de design cohérent (palette, typographie, grilles, états interactifs).",
+    "prompt": "Agis comme un directeur artistique produit senior. Propose un design system complet pour [TYPE DE SITE] destiné à [CIBLE] : palette de couleurs (fond, surfaces, accents, contraste WCAG AA), hiérarchie typographique, composants clés, micro-interactions sobres et structure responsive mobile-first."
+  },
+  {
+    "id": "prm-model-selector",
+    "title": "Matrice de Choix de Modèle IA (Coût / Qualité)",
+    "category": "Modèles IA",
+    "model": "Tous modèles",
+    "difficulty": "Débutant",
+    "description": "Aide à choisir entre modèle local Ollama, modèle Flash rapide ou modèle Frontier.",
+    "prompt": "Analyse mon cas d'usage IA : [CAS D'USAGE], volume mensuel estimé [VOLUME], niveau de confidentialité [PUBLIC/INTERNE/CONFIDENTIEL]. Recommande l'architecture optimale (Local Ollama vs API Flash vs API Frontier) en comparant latence, confidentialité RGPD, coût mensuel estimé et qualité attendue."
+  }
+]

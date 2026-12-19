@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <title>Neural Lab — Blog IA Francophone : Prompts, Agents IA, Modèles LLM &amp; Cybersécurité</title>
+  <meta name="description" content="Guides pratiques sur l'Intelligence Artificielle en français : meilleurs prompts ChatGPT, Claude et Gemini prêts à copier, agents IA MCP, comparatif modèles LLM cloud &amp; Ollama local, et cybersécurité IA." />
+  <meta name="keywords" content="blog IA, intelligence artificielle 2026, prompts ChatGPT, prompts Claude, prompts Gemini, prompt engineering, méthode CRAFT, agents IA, MCP, cybersécurité IA, OWASP LLM, injection de prompt, Ollama IA locale gratuite, comparatif modèles IA, Mistral, automatisation IA" />
+  <link rel="canonical" href="https://vinnie06.github.io/neural-lab-ia/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:site_name" content="Neural Lab — IA, Prompts, Agents &amp; Cybersécurité" />
+  <meta property="og:title" content="Neural Lab — Blog IA : Prompts, Agents IA, Modèles LLM &amp; Cybersécurité" />
+  <meta property="og:description" content="Prompts prêts à copier, comparatif des modèles IA (Gemini, Claude, GPT, Mistral, Ollama), architectures agents MCP et défense cybersécurité IA." />
+  <meta property="og:url" content="https://vinnie06.github.io/neural-lab-ia/" />
+  <meta property="og:image" content="https://vinnie06.github.io/neural-lab-ia/assets/og-banner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Neural Lab — Blog IA, Prompts, Agents &amp; Cybersécurité" />
+  <meta name="twitter:description" content="Maîtrisez les prompts, les agents IA MCP, les modèles LLM et la cybersécurité IA avec des guides vérifiés." />
+  <meta name="twitter:image" content="https://vinnie06.github.io/neural-lab-ia/assets/og-banner.png" />
+  <link rel="alternate" type="application/rss+xml" title="Flux RSS Neural Lab IA" href="./feed.xml" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050811'/%3E%3Cpath d='M18 46V18l28 28V18' fill='none' stroke='%2300e5ff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script defer src="./js/security.js"></script>
+  <script defer src="./js/app.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Neural Lab — Blog IA, Prompts, Agents & Cybersécurité","url":"https://vinnie06.github.io/neural-lab-ia/","inLanguage":"fr-FR","description":"Blog francophone de référence sur l'Intelligence Artificielle, le Prompt Engineering, les Agents IA MCP, les modèles LLM et la Cybersécurité IA."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quel modèle IA choisir entre Gemini, Claude, GPT, Mistral et Ollama local ?","acceptedAnswer":{"@type":"Answer","text":"Utilisez Ollama (Qwen 3, Llama, Mistral) pour vos documents confidentiels en 100 % local gratuit, Gemini 2.5 Flash pour les automatisations rapides à très bas coût, et Claude 4 Sonnet, Gemini 2.5 Pro ou GPT-5 pour le code complexe et les audits sécurité."}},{"@type":"Question","name":"Comment écrire un bon prompt IA du premier coup ?","acceptedAnswer":{"@type":"Answer","text":"Appliquez la méthode C.R.A.F.T. : précisez le Contexte, le Rôle expert attendu, l'Action concrète, le Format exact de sortie et les Contraintes à respecter."}},{"@type":"Question","name":"Comment sécuriser une application ou un agent IA contre les failles ?","acceptedAnswer":{"@type":"Answer","text":"Ne stockez jamais de clés API dans le code versionné (.env ignoré dans .gitignore), appliquez une politique CSP stricte sans innerHTML ni scripts inline, séparez les agents lecture/écriture via MCP et exigez une validation humaine avant toute action irréversible."}},{"@type":"Question","name":"Peut-on utiliser une intelligence artificielle gratuitement et en respectant le RGPD ?","acceptedAnswer":{"@type":"Answer","text":"Oui : avec Ollama installé localement sur votre ordinateur, des modèles open-weights comme Qwen 3 ou Llama tournent sans abonnement et sans qu'aucune donnée personnelle ne quitte votre machine."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="./index.html">
+        <div class="brand-mark">NL</div>
+        <div class="brand-text">
+          <strong>NEURAL LAB</strong>
+          <span>IA · PROMPTS · AGENTS · CYBER</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a class="nav-link" href="#articles">Articles</a>
+        <a class="nav-link" href="#prompts">Bibliothèque Prompts</a>
+        <a class="nav-link" href="#modeles">Modèles IA</a>
+        <a class="nav-link" href="#securite">Sécurité</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-sm btn-ghost" id="theme-toggle" type="button">☀ Clair</button>
+        <a class="btn btn-sm btn-primary" href="./studio.html">✦ Publier</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ══ HERO ÉDITORIAL ══ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="security-ribbon">🔒 CSP STRICT · ZÉRO TRACKER · ARCHITECTURE STATIQUE DURCIE</div>
+          <h1 class="hero-title">
+            Maîtrisez l'<span class="grad">IA, les Agents</span> &amp; la <span class="grad">Cybersécurité</span>.
+          </h1>
+          <p class="hero-lead">
+            Guides techniques vérifiés, prompts prêts à copier, comparatifs objectifs des modèles cloud et locaux, et défense concrète contre les vulnérabilités IA modernes.
+          </p>
+          <div class="hero-stats">
+            <div class="hero-stat"><strong id="stat-articles">--</strong><span>Dossiers techniques</span></div>
+            <div class="hero-stat"><strong id="stat-prompts">--</strong><span>Prompts copiables</span></div>
+            <div class="hero-stat"><strong id="stat-models">--</strong><span>Modèles IA comparés</span></div>
+            <div class="hero-stat"><strong>A+</strong><span>Sécurité HTTP/CSP</span></div>
+          </div>
+        </div>
+
+        <article class="featured-card" id="featured-article" aria-label="Dossier à la une"></article>
+      </div>
+    </section>
+
+    <!-- ══ ARTICLES & DOSSIERS ══ -->
+    <section class="section" id="articles">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Derniers Dossiers &amp; Guides Pratiques</h2>
+            <p>Filtrez par thématique, recherchez un sujet précis ou sauvegardez vos lectures favorites.</p>
+          </div>
+        </div>
+
+        <div class="filter-toolbar">
+          <div class="pills-group" role="tablist" aria-label="Filtres par catégorie">
+            <button class="pill-btn active" type="button" data-cat="Tous">Tous</button>
+            <button class="pill-btn" type="button" data-cat="Prompts">Prompts</button>
+            <button class="pill-btn" type="button" data-cat="Agents IA">Agents IA</button>
+            <button class="pill-btn" type="button" data-cat="Cybersécurité">Cybersécurité</button>
+            <button class="pill-btn" type="button" data-cat="Modèles IA">Modèles IA</button>
+            <button class="pill-btn" type="button" data-cat="Conseils">Conseils</button>
+            <button class="pill-btn" type="button" data-cat="__SAVED__">★ Favoris</button>
+          </div>
+
+          <div class="search-controls">
+            <input class="input" id="search-input" type="search" placeholder="Rechercher (MCP, Ollama, XSS, C.R.A.F.T.)..." aria-label="Rechercher un article" />
+            <select class="select" id="sort-select" aria-label="Trier les articles">
+              <option value="recent">Plus récents</option>
+              <option value="short">Lecture rapide</option>
+              <option value="level">Par niveau</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="articles-grid" id="articles-grid"></div>
+      </div>
+    </section>
+
+    <!-- ══ BIBLIOTHÈQUE DE PROMPTS ══ -->
+    <section class="section" id="prompts">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Bibliothèque de Prompts Prêts à l'Emploi</h2>
+            <p>Des prompts testés sur le terrain, calibrés pour obtenir des réponses fiables en 1 clic.</p>
+          </div>
+          <div class="pills-group">
+            <button class="pill-btn active" type="button" data-pcat="Tous">Tous</button>
+            <button class="pill-btn" type="button" data-pcat="Cybersécurité">Cybersécurité</button>
+            <button class="pill-btn" type="button" data-pcat="Agents IA">Agents IA</button>
+            <button class="pill-btn" type="button" data-pcat="Prompts">Prompts</button>
+            <button class="pill-btn" type="button" data-pcat="Modèles IA">Modèles IA</button>
+            <button class="pill-btn" type="button" data-pcat="Conseils">Conseils</button>
+          </div>
+        </div>
+
+        <div class="prompts-grid" id="prompts-grid"></div>
+      </div>
+    </section>
+
+    <!-- ══ COMPARATEUR DE MODÈLES IA ══ -->
+    <section class="section" id="modeles">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Comparateur des Modèles IA (Cloud &amp; Locaux)</h2>
+            <p>Choisissez le modèle optimal selon la confidentialité, la taille de contexte et le budget.</p>
+          </div>
+          <div class="pills-group">
+            <button class="pill-btn active" type="button" data-mfilter="Tous">Tous</button>
+            <button class="pill-btn" type="button" data-mfilter="Cloud">Cloud</button>
+            <button class="pill-btn" type="button" data-mfilter="Local">100 % Local (Ollama)</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="models-table">
+            <thead>
+              <tr>
+                <th>Modèle</th>
+                <th>Déploiement</th>
+                <th>Contexte</th>
+                <th>Confidentialité</th>
+                <th>Coût</th>
+                <th>Points forts</th>
+                <th>Idéal pour</th>
+              </tr>
+            </thead>
+            <tbody id="models-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ ARCHITECTURE SÉCURITÉ DU BLOG ══ -->
+    <section class="section" id="securite">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Architecture Sécurisée par Conception (Security-by-Design)</h2>
+            <p>Ce site applique en production les standards de défense qu'il enseigne.</p>
+          </div>
+        </div>
+
+        <div class="security-grid">
+          <div class="sec-card">
+            <h3>01 · ZÉRO BASE EXPOSÉE</h3>
+            <p>Architecture 100 % statique : aucune base SQL ni panneau PHP/WordPress exposé aux attaques par force brute ou injections SQL.</p>
+          </div>
+          <div class="sec-card">
+            <h3>02 · CSP STRICT &amp; ZÉRO XSS</h3>
+            <p>Politique <code>script-src 'self'</code> et <code>style-src 'self'</code>, zéro script inline, rendu exclusivement par nœuds DOM <code>textContent</code> (zéro <code>innerHTML</code>).</p>
+          </div>
+          <div class="sec-card">
+            <h3>03 · EN-TÊTES HTTP A+</h3>
+            <p>HSTS preload 2 ans, <code>X-Frame-Options: DENY</code>, <code>nosniff</code>, <code>COOP/CORP</code> et <code>Permissions-Policy</code> restrictifs prêts pour Vercel &amp; Cloudflare.</p>
+          </div>
+          <div class="sec-card">
+            <h3>04 · AUDIT AUTOMATISÉ</h3>
+            <p>Un script d'audit pré-déploiement vérifie l'absence de clés API exposées, de motifs dangereux et valide chaque JSON avant publication.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ FAQ SEO (RICH SNIPPETS GOOGLE) ══ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Questions Fréquentes sur l'IA, les Prompts &amp; la Cybersécurité</h2>
+            <p>Réponses claires et directes aux questions les plus recherchées en 2026.</p>
+          </div>
+        </div>
+
+        <div class="faq-grid">
+          <details class="faq-item" open>
+            <summary>Quel modèle IA choisir entre Gemini, Claude, GPT, Mistral et Ollama local ?</summary>
+            <p>Utilisez <strong>Ollama (Qwen 3, Llama, Mistral)</strong> pour vos documents confidentiels en 100 % local gratuit, <strong>Gemini 2.5 Flash</strong> pour les automatisations rapides à très bas coût, et <strong>Claude 4 Sonnet, Gemini 2.5 Pro ou GPT-5</strong> pour le code complexe et les audits sécurité.</p>
+          </details>
+          <details class="faq-item" open>
+            <summary>Comment écrire un bon prompt IA du premier coup ?</summary>
+            <p>Appliquez la <strong>méthode C.R.A.F.T.</strong> : précisez le Contexte, le Rôle expert attendu, l'Action concrète, le Format exact de sortie et les Contraintes à respecter.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Comment sécuriser une application ou un agent IA contre les failles ?</summary>
+            <p>Ne stockez jamais de clés API dans le code versionné (<code>.env</code> dans <code>.gitignore</code>), appliquez une politique CSP stricte sans scripts inline, séparez les agents lecture/écriture via MCP et exigez une validation humaine avant toute action irréversible.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Peut-on utiliser une intelligence artificielle gratuitement et en respectant le RGPD ?</summary>
+            <p>Oui : avec <strong>Ollama</strong> installé localement sur votre ordinateur, des modèles open-weights comme Qwen 3 ou Llama tournent sans abonnement et sans qu'aucune donnée personnelle ne quitte votre machine.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>NEURAL LAB</strong> — Blog IA, Prompts, Agents &amp; Cybersécurité · Zéro cookie publicitaire · Zéro tracker</div>
+      <div class="nav-links">
+        <a class="nav-link" href="./feed.xml">Flux RSS</a>
+        <a class="nav-link" href="./sitemap.xml">Sitemap</a>
+        <a class="nav-link" href="./llms.txt">llms.txt</a>
+        <a class="nav-link" href="./studio.html">Studio Rédaction</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══ MODALE DE LECTURE D'ARTICLE ══ -->
+  <div class="modal-backdrop hidden" id="reader-backdrop" role="dialog" aria-modal="true" aria-label="Lecture d'article">
+    <div class="reader-modal">
+      <div class="read-progress-track">
+        <div class="read-progress-bar" id="read-progress-bar"></div>
+      </div>
+      <div class="reader-header" id="reader-header"></div>
+      <div class="reader-body" id="reader-body"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

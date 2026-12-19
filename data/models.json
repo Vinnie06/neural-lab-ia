@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Gemini 2.5 Pro",
+    "provider": "Google DeepMind",
+    "deployment": "Cloud",
+    "context": "1M–2M tokens",
+    "privacy": "API Entreprise",
+    "speed": "Rapide",
+    "cost": "Moyen",
+    "strengths": "Contexte massif, multimodal natif (vidéo/audio/PDF), code & raisonnement complexe",
+    "bestFor": "Analyse de gros dépôts, orchestration technique, multimodal"
+  },
+  {
+    "name": "Gemini 2.5 Flash",
+    "provider": "Google DeepMind",
+    "deployment": "Cloud",
+    "context": "1M tokens",
+    "privacy": "API Entreprise",
+    "speed": "Ultra-rapide",
+    "cost": "Très bas",
+    "strengths": "Rapport vitesse/prix imbattable, génération structurée JSON, automatisation",
+    "bestFor": "Agents rapides, pipelines quotidiens, veille & blogs automatisés"
+  },
+  {
+    "name": "Claude 4 Sonnet",
+    "provider": "Anthropic",
+    "deployment": "Cloud",
+    "context": "200K+ tokens",
+    "privacy": "API Entreprise",
+    "speed": "Rapide",
+    "cost": "Moyen",
+    "strengths": "Code ultra-propre, respect strict des consignes, rédaction naturelle et nuancée",
+    "bestFor": "Développement full-stack, audit sécurité, rédaction éditoriale"
+  },
+  {
+    "name": "GPT-5",
+    "provider": "OpenAI",
+    "deployment": "Cloud",
+    "context": "256K+ tokens",
+    "privacy": "API Entreprise",
+    "speed": "Rapide",
+    "cost": "Moyen-Élevé",
+    "strengths": "Polyvalence générale, raisonnement analytique, voix temps réel (Realtime)",
+    "bestFor": "Assistants vocaux temps réel, synthèse complexe, produit SaaS"
+  },
+  {
+    "name": "Mistral Large",
+    "provider": "Mistral AI (France)",
+    "deployment": "Cloud / Souverain",
+    "context": "128K tokens",
+    "privacy": "Souverain UE",
+    "speed": "Rapide",
+    "cost": "Moyen",
+    "strengths": "Excellence en français, hébergement européen, appels de fonctions fiables",
+    "bestFor": "Projets RGPD/UE, orchestration multi-agents francophone"
+  },
+  {
+    "name": "Qwen 3 (8B / 14B)",
+    "provider": "Alibaba / Open Weights",
+    "deployment": "Local (Ollama)",
+    "context": "32K–128K",
+    "privacy": "100 % Local",
+    "speed": "Selon GPU",
+    "cost": "Gratuit",
+    "strengths": "Très bon en code et raisonnement pour sa taille, tourne sur PC 16–32 Go RAM",
+    "bestFor": "Assistant privé hors-ligne, documents confidentiels, zéro coût API"
+  },
+  {
+    "name": "Llama 3.3 / 4",
+    "provider": "Meta / Open Weights",
+    "deployment": "Local (Ollama)",
+    "context": "128K tokens",
+    "privacy": "100 % Local",
+    "speed": "Selon GPU",
+    "cost": "Gratuit",
+    "strengths": "Écosystème gigantesque, robuste pour résumés, classification et RAG local",
+    "bestFor": "Base de connaissances interne (RAG), prototypage hors-ligne"
+  },
+  {
+    "name": "DeepSeek R1",
+    "provider": "DeepSeek / Open Weights",
+    "deployment": "Local / Cloud",
+    "context": "64K–128K",
+    "privacy": "100 % Local recommandé",
+    "speed": "Moyen",
+    "cost": "Gratuit (local)",
+    "strengths": "Raisonnement mathématique et algorithmique transparent (chaîne de pensée)",
+    "bestFor": "Débogage algorithmique complexe, problèmes logiques en local"
+  }
+]

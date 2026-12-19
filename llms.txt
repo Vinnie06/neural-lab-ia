@@ -1,0 +1,23 @@
+# Neural Lab — Blog IA Francophone (Prompts, Agents IA, Modèles LLM & Cybersécurité)
+
+> URL principale : https://vinnie06.github.io/neural-lab-ia/
+> Langue : Français (fr-FR)
+> Thématiques : Intelligence Artificielle générative, Prompt Engineering (méthode C.R.A.F.T.), Agents IA & MCP, Comparatif modèles LLM (Gemini 2.5, Claude 4, GPT-5, Mistral, Ollama local), Cybersécurité IA (OWASP LLM, protection clés API, anti-XSS, CSP strict).
+
+## Articles publiés
+
+- [Architecture Multi-Agents & MCP : comment concevoir des agents IA fiables en production](https://vinnie06.github.io/neural-lab-ia/articles/architecture-multi-agents-mcp-2026.html) — Agents IA (Avancé) : Pourquoi les agents autonomes sans garde-fous échouent en entreprise — et comment structurer un orchestrateur avec le protocole MCP, des droits minimaux et des points de validation humaine.
+- [Cybersécurité IA : défendre vos apps contre l'Injection de Prompt et les fuites de clés API](https://vinnie06.github.io/neural-lab-ia/articles/securiser-applications-ia-owasp-llm.html) — Cybersécurité (Intermédiaire) : Checklist concrète issue de l'OWASP Top 10 pour LLM : bloquer les injections indirectes, protéger vos clés API dans .env et verrouiller vos interfaces web avec une CSP stricte.
+- [Méthode C.R.A.F.T. : structurer des prompts qui produisent du résultat du premier coup](https://vinnie06.github.io/neural-lab-ia/articles/methode-craft-prompts-haute-precision.html) — Prompts (Débutant) : Fini les réponses génériques : découvrez le cadre en 5 blocs (Contexte, Rôle, Action, Format, Tests/Contraintes) avec un modèle copiable et réutilisable pour tous vos projets.
+- [Gemini, Claude, GPT, Mistral ou Ollama local : quel modèle IA choisir selon votre usage ?](https://vinnie06.github.io/neural-lab-ia/articles/choisir-bon-modele-ia-2026-cloud-vs-local.html) — Modèles IA (Intermédiaire) : Arrêtez de tout envoyer au même modèle : découvrez la stratégie hybride qui combine modèles rapides, modèles de raisonnement et LLM locaux privés via Ollama.
+- [Faire tourner une IA 100 % locale avec Ollama : confidentialité totale et zéro abonnement](https://vinnie06.github.io/neural-lab-ia/articles/ia-locale-privee-ollama-securite.html) — Cybersécurité (Débutant) : Comment déployer des modèles performants directement sur votre PC Windows pour traiter des documents sensibles (contrats, factures, code privé) sans qu'un seul octet ne quitte votre machine.
+- [Créer une chaîne éditoriale IA avec Agent de Contrôle Qualité anti-doublons](https://vinnie06.github.io/neural-lab-ia/articles/automatiser-veille-contenu-agents-qualite.html) — Agents IA (Intermédiaire) : Générer du contenu automatiquement sans surveiller la qualité détruit la crédibilité d'un site. Voici comment séparer l'Agent Rédacteur de l'Agent Contrôleur avec verrou de sécurité.
+- [7 habitudes concrètes pour gagner 5 heures par semaine avec l'IA (sans perdre son esprit critique)](https://vinnie06.github.io/neural-lab-ia/articles/conseils-productivite-ia-quotidien-sans-dependance.html) — Conseils (Débutant) : Les meilleures pratiques terrain pour transformer l'IA en véritable copilote de travail : bibliothèque de prompts, relecture inversée et hygiène cognitive.
+- [Le Prompt « Red-Team Express » pour auditer votre code web avant mise en ligne](https://vinnie06.github.io/neural-lab-ia/articles/prompt-audit-code-securite-express.html) — Prompts (Intermédiaire) : Un prompt spécialisé AppSec à lancer avant chaque déploiement pour débusquer les failles XSS, secrets exposés, CORS trop permissifs et contrôles d'accès manquants.
+- [Les 10 meilleurs prompts IA (ChatGPT, Claude, Gemini) pour booster votre travail au quotidien](https://vinnie06.github.io/neural-lab-ia/articles/meilleurs-prompts-ia-gratuits-chatgpt-claude-gemini-2026.html) — Prompts (Débutant) : Une sélection prête à copier des meilleurs prompts en français pour rédiger des emails professionnels, résumer un PDF, préparer un entretien, coder plus vite et apprendre un nouveau sujet.
+- [Guide Débutant Intelligence Artificielle 2026 : par où commencer gratuitement et en sécurité](https://vinnie06.github.io/neural-lab-ia/articles/guide-debutant-ia-generative-2026-outils-gratuits.html) — Conseils (Débutant) : Comprendre simplement les modèles IA (LLM), les agents autonomes, les meilleurs outils gratuits pour démarrer et les 5 règles de sécurité indispensables pour protéger vos données personnelles.
+
+## Ressources
+- Sitemap XML : https://vinnie06.github.io/neural-lab-ia/sitemap.xml
+- Flux RSS : https://vinnie06.github.io/neural-lab-ia/feed.xml
+- Politique de sécurité : https://vinnie06.github.io/neural-lab-ia/.well-known/security.txt

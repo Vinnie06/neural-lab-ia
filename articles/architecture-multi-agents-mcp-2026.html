@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <title>Architecture Multi-Agents &amp; MCP : comment concevoir des agents IA fiables en production | Neural Lab IA</title>
+  <meta name="description" content="Pourquoi les agents autonomes sans garde-fous échouent en entreprise — et comment structurer un orchestrateur avec le protocole MCP, des droits minimaux et des points de validation humaine." />
+  <meta name="keywords" content="MCP, Multi-Agents, Orchestration, Human-in-the-Loop, Agents IA, Intelligence Artificielle, Prompts IA, Cybersécurité IA" />
+  <link rel="canonical" href="https://vinnie06.github.io/neural-lab-ia/articles/architecture-multi-agents-mcp-2026.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:site_name" content="Neural Lab — IA, Prompts, Agents &amp; Cybersécurité" />
+  <meta property="og:title" content="Architecture Multi-Agents &amp; MCP : comment concevoir des agents IA fiables en production" />
+  <meta property="og:description" content="Pourquoi les agents autonomes sans garde-fous échouent en entreprise — et comment structurer un orchestrateur avec le protocole MCP, des droits minimaux et des points de validation humaine." />
+  <meta property="og:url" content="https://vinnie06.github.io/neural-lab-ia/articles/architecture-multi-agents-mcp-2026.html" />
+  <meta property="og:image" content="https://vinnie06.github.io/neural-lab-ia/assets/og-banner.png" />
+  <meta property="article:published_time" content="2026-12-19" />
+  <meta property="article:section" content="Agents IA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Architecture Multi-Agents &amp; MCP : comment concevoir des agents IA fiables en production" />
+  <meta name="twitter:description" content="Pourquoi les agents autonomes sans garde-fous échouent en entreprise — et comment structurer un orchestrateur avec le protocole MCP, des droits minimaux et des points de validation humaine." />
+  <meta name="twitter:image" content="https://vinnie06.github.io/neural-lab-ia/assets/og-banner.png" />
+  <link rel="alternate" type="application/rss+xml" title="Flux RSS Neural Lab IA" href="../feed.xml" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <script defer src="../js/security.js"></script>
+  <script defer src="../js/article-page.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Architecture Multi-Agents & MCP : comment concevoir des agents IA fiables en production", "description": "Pourquoi les agents autonomes sans garde-fous échouent en entreprise — et comment structurer un orchestrateur avec le protocole MCP, des droits minimaux et des points de validation humaine.", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "inLanguage": "fr-FR", "articleSection": "Agents IA", "keywords": "MCP, Multi-Agents, Orchestration, Human-in-the-Loop, Agents IA, Intelligence Artificielle, Prompts IA, Cybersécurité IA", "image": "https://vinnie06.github.io/neural-lab-ia/assets/og-banner.png", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://vinnie06.github.io/neural-lab-ia/articles/architecture-multi-agents-mcp-2026.html"}, "author": {"@type": "Person", "name": "Vincent · Neural Lab"}, "publisher": {"@type": "Organization", "name": "Neural Lab"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil Neural Lab", "item": "https://vinnie06.github.io/neural-lab-ia/"}, {"@type": "ListItem", "position": 2, "name": "Agents IA", "item": "https://vinnie06.github.io/neural-lab-ia/#articles"}, {"@type": "ListItem", "position": 3, "name": "Architecture Multi-Agents & MCP : comment concevoir des agents IA fiables en production", "item": "https://vinnie06.github.io/neural-lab-ia/articles/architecture-multi-agents-mcp-2026.html"}]}</script>
+</head>
+<body>
+  <div class="read-progress-track"><div class="read-progress-bar" id="page-read-progress"></div></div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="../index.html">
+        <div class="brand-mark">NL</div>
+        <div class="brand-text">
+          <strong>NEURAL LAB</strong>
+          <span>IA · PROMPTS · AGENTS · CYBER</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Navigation">
+        <a class="nav-link" href="../index.html#articles">Tous les articles</a>
+        <a class="nav-link" href="../index.html#prompts">Prompts</a>
+        <a class="nav-link" href="../index.html#modeles">Modèles IA</a>
+        <a class="nav-link" href="../index.html#securite">Sécurité</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-sm btn-ghost" id="theme-toggle" type="button">☀ Clair</button>
+        <button class="btn btn-sm" id="btn-share-article" type="button">🔗 Partager</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container article-page-main">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="../index.html">Accueil</a>
+      <span>›</span>
+      <a href="../index.html#articles">Agents IA</a>
+      <span>›</span>
+      <span>Architecture Multi-Agents &amp; MCP : comment concevoir des agents IA fiables en production</span>
+    </nav>
+
+    <article class="article-full-card">
+      <header class="reader-header">
+        <div class="reader-top-row">
+          <span class="badge badge-agents">Agents IA · Avancé</span>
+          <a class="btn btn-sm" href="../index.html#articles">← Retour au blog</a>
+        </div>
+        <h1 class="reader-title">Architecture Multi-Agents &amp; MCP : comment concevoir des agents IA fiables en production</h1>
+        <p class="article-lead">Pourquoi les agents autonomes sans garde-fous échouent en entreprise — et comment structurer un orchestrateur avec le protocole MCP, des droits minimaux et des points de validation humaine.</p>
+        <div class="reader-meta">
+          <span>Publié le <time datetime="2026-12-19">19/12/2026</time></span>
+          <span>Temps de lecture : 7 min</span>
+          <span>Par Vincent · Neural Lab</span>
+        </div>
+        <div class="card-tags article-tags-row"><span class="tag-chip">#MCP</span><span class="tag-chip">#Multi-Agents</span><span class="tag-chip">#Orchestration</span><span class="tag-chip">#Human-in-the-Loop</span></div>
+      </header>
+
+      <div class="reader-body">
+        <p>Un agent IA ne devient réellement utile que lorsqu&#x27;il peut interagir avec vos outils : bases de données, dépôts Git, recherche web ou calendrier. Mais donner un accès libre à un modèle sans architecture stricte conduit rapidement à des actions imprévisibles ou des boucles coûteuses.</p>
+        <h2>1. Le standard MCP (Model Context Protocol)</h2>
+        <p>Le protocole MCP sépare proprement le cerveau (le LLM) des outils (serveurs MCP dédiés : Brave Search, Supabase, GitHub, système de fichiers). Chaque outil expose un schéma JSON strict décrivant exactement ses paramètres autorisés.</p>
+        <ul class="reader-list">
+          <li>Principe du moindre privilège : séparez toujours les agents de lecture (read-only) des agents d&#x27;écriture.</li>
+          <li>Validation humaine obligatoire avant toute action irréversible (suppression, déploiement, envoi d&#x27;email, paiement).</li>
+          <li>Journalisation complète de chaque appel d&#x27;outil (horodatage, paramètres, code retour) pour audit.</li>
+        </ul>
+        <aside class="reader-callout security">
+          <strong>🛡️ Règle d&#x27;or Cybersécurité Agents</strong>
+          <p>Ne passez jamais de clés secrètes directement dans le prompt système d&#x27;un agent. Injectez les credentials côté serveur MCP uniquement, via variables d&#x27;environnement isolées.</p>
+        </aside>
+        <h2>2. Prompt système d&#x27;orchestrateur prêt à l&#x27;emploi</h2>
+        <div class="reader-prompt-box">
+          <div class="reader-prompt-bar">
+            <span>⚡ PROMPT — Orchestrateur Multi-Agents avec Garde-Fous (Claude 4 / Gemini 2.5 Pro / GPT-5)</span>
+            <button class="btn btn-sm btn-primary" type="button" data-copy-target="copy-block-1">📋 Copier</button>
+          </div>
+          <pre class="reader-prompt-pre" id="copy-block-1">Tu es un orchestrateur technique strict. Pour toute demande complexe :
+1. Décompose l&#x27;objectif en étapes atomiques vérifiables.
+2. Identifie les outils en lecture seule à appeler d&#x27;abord pour collecter les faits.
+3. Avant toute écriture, suppression ou publication externe, présente un plan concis listant les fichiers impactés et attends une validation explicite.
+4. Ne devine jamais un chemin de fichier, une clé ou une sortie de commande : vérifie toujours par un outil.</pre>
+        </div>
+        <h2>3. Pattern de vérification en 3 temps</h2>
+        <p>Les systèmes les plus robustes suivent la boucle Planifier → Exécuter dans un périmètre isolé → Vérifier par un test déterministe (linter, compilation TypeScript, tests unitaires) avant de déclarer la tâche terminée.</p>
+      </div>
+    </article>
+
+    <section class="section" aria-label="Articles complémentaires">
+      <div class="section-head">
+        <div>
+          <h2>Continuer votre lecture</h2>
+          <p>D'autres guides sélectionnés sur l'IA, les prompts et la cybersécurité.</p>
+        </div>
+      </div>
+      <div class="articles-grid">
+          <a class="article-card link-card" href="./automatiser-veille-contenu-agents-qualite.html">
+            <div class="card-meta-top">
+              <span class="badge badge-agents">Agents IA</span>
+              <span class="card-time">6 min</span>
+            </div>
+            <h3>Créer une chaîne éditoriale IA avec Agent de Contrôle Qualité anti-doublons</h3>
+            <p>Générer du contenu automatiquement sans surveiller la qualité détruit la crédibilité d&#x27;un site. Voici comment séparer l&#x27;Agent Rédacteur de l&#x27;Agent Contrôleur avec verrou de sécurité.</p>
+          </a>
+          <a class="article-card link-card" href="./securiser-applications-ia-owasp-llm.html">
+            <div class="card-meta-top">
+              <span class="badge badge-cyber">Cybersécurité</span>
+              <span class="card-time">8 min</span>
+            </div>
+            <h3>Cybersécurité IA : défendre vos apps contre l&#x27;Injection de Prompt et les fuites de clés API</h3>
+            <p>Checklist concrète issue de l&#x27;OWASP Top 10 pour LLM : bloquer les injections indirectes, protéger vos clés API dans .env et verrouiller vos interfaces web avec une CSP stricte.</p>
+          </a>
+          <a class="article-card link-card" href="./methode-craft-prompts-haute-precision.html">
+            <div class="card-meta-top">
+              <span class="badge badge-prompts">Prompts</span>
+              <span class="card-time">5 min</span>
+            </div>
+            <h3>Méthode C.R.A.F.T. : structurer des prompts qui produisent du résultat du premier coup</h3>
+            <p>Fini les réponses génériques : découvrez le cadre en 5 blocs (Contexte, Rôle, Action, Format, Tests/Contraintes) avec un modèle copiable et réutilisable pour tous vos projets.</p>
+          </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>NEURAL LAB</strong> — Blog IA, Prompts, Agents &amp; Cybersécurité · Zéro tracker</div>
+      <div><a class="nav-link" href="../feed.xml">Flux RSS</a></div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

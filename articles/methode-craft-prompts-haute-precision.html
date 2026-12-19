@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <title>Méthode C.R.A.F.T. : structurer des prompts qui produisent du résultat du premier coup | Neural Lab IA</title>
+  <meta name="description" content="Fini les réponses génériques : découvrez le cadre en 5 blocs (Contexte, Rôle, Action, Format, Tests/Contraintes) avec un modèle copiable et réutilisable pour tous vos projets." />
+  <meta name="keywords" content="Prompt Engineering, Productivité, Frameworks, Prompts, Intelligence Artificielle, Prompts IA, Agents IA, Cybersécurité IA" />
+  <link rel="canonical" href="https://vinnie06.github.io/neural-lab-ia/articles/methode-craft-prompts-haute-precision.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:site_name" content="Neural Lab — IA, Prompts, Agents &amp; Cybersécurité" />
+  <meta property="og:title" content="Méthode C.R.A.F.T. : structurer des prompts qui produisent du résultat du premier coup" />
+  <meta property="og:description" content="Fini les réponses génériques : découvrez le cadre en 5 blocs (Contexte, Rôle, Action, Format, Tests/Contraintes) avec un modèle copiable et réutilisable pour tous vos projets." />
+  <meta property="og:url" content="https://vinnie06.github.io/neural-lab-ia/articles/methode-craft-prompts-haute-precision.html" />
+  <meta property="og:image" content="https://vinnie06.github.io/neural-lab-ia/assets/og-banner.png" />
+  <meta property="article:published_time" content="2026-12-17" />
+  <meta property="article:section" content="Prompts" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Méthode C.R.A.F.T. : structurer des prompts qui produisent du résultat du premier coup" />
+  <meta name="twitter:description" content="Fini les réponses génériques : découvrez le cadre en 5 blocs (Contexte, Rôle, Action, Format, Tests/Contraintes) avec un modèle copiable et réutilisable pour tous vos projets." />
+  <meta name="twitter:image" content="https://vinnie06.github.io/neural-lab-ia/assets/og-banner.png" />
+  <link rel="alternate" type="application/rss+xml" title="Flux RSS Neural Lab IA" href="../feed.xml" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <script defer src="../js/security.js"></script>
+  <script defer src="../js/article-page.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Méthode C.R.A.F.T. : structurer des prompts qui produisent du résultat du premier coup", "description": "Fini les réponses génériques : découvrez le cadre en 5 blocs (Contexte, Rôle, Action, Format, Tests/Contraintes) avec un modèle copiable et réutilisable pour tous vos projets.", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "inLanguage": "fr-FR", "articleSection": "Prompts", "keywords": "Prompt Engineering, Productivité, Frameworks, Prompts, Intelligence Artificielle, Prompts IA, Agents IA, Cybersécurité IA", "image": "https://vinnie06.github.io/neural-lab-ia/assets/og-banner.png", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://vinnie06.github.io/neural-lab-ia/articles/methode-craft-prompts-haute-precision.html"}, "author": {"@type": "Person", "name": "Vincent · Neural Lab"}, "publisher": {"@type": "Organization", "name": "Neural Lab"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil Neural Lab", "item": "https://vinnie06.github.io/neural-lab-ia/"}, {"@type": "ListItem", "position": 2, "name": "Prompts", "item": "https://vinnie06.github.io/neural-lab-ia/#articles"}, {"@type": "ListItem", "position": 3, "name": "Méthode C.R.A.F.T. : structurer des prompts qui produisent du résultat du premier coup", "item": "https://vinnie06.github.io/neural-lab-ia/articles/methode-craft-prompts-haute-precision.html"}]}</script>
+</head>
+<body>
+  <div class="read-progress-track"><div class="read-progress-bar" id="page-read-progress"></div></div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="../index.html">
+        <div class="brand-mark">NL</div>
+        <div class="brand-text">
+          <strong>NEURAL LAB</strong>
+          <span>IA · PROMPTS · AGENTS · CYBER</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Navigation">
+        <a class="nav-link" href="../index.html#articles">Tous les articles</a>
+        <a class="nav-link" href="../index.html#prompts">Prompts</a>
+        <a class="nav-link" href="../index.html#modeles">Modèles IA</a>
+        <a class="nav-link" href="../index.html#securite">Sécurité</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-sm btn-ghost" id="theme-toggle" type="button">☀ Clair</button>
+        <button class="btn btn-sm" id="btn-share-article" type="button">🔗 Partager</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container article-page-main">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="../index.html">Accueil</a>
+      <span>›</span>
+      <a href="../index.html#articles">Prompts</a>
+      <span>›</span>
+      <span>Méthode C.R.A.F.T. : structurer des prompts qui produisent du résultat du premier coup</span>
+    </nav>
+
+    <article class="article-full-card">
+      <header class="reader-header">
+        <div class="reader-top-row">
+          <span class="badge badge-prompts">Prompts · Débutant</span>
+          <a class="btn btn-sm" href="../index.html#articles">← Retour au blog</a>
+        </div>
+        <h1 class="reader-title">Méthode C.R.A.F.T. : structurer des prompts qui produisent du résultat du premier coup</h1>
+        <p class="article-lead">Fini les réponses génériques : découvrez le cadre en 5 blocs (Contexte, Rôle, Action, Format, Tests/Contraintes) avec un modèle copiable et réutilisable pour tous vos projets.</p>
+        <div class="reader-meta">
+          <span>Publié le <time datetime="2026-12-17">17/12/2026</time></span>
+          <span>Temps de lecture : 5 min</span>
+          <span>Par Vincent · Neural Lab</span>
+        </div>
+        <div class="card-tags article-tags-row"><span class="tag-chip">#Prompt Engineering</span><span class="tag-chip">#Productivité</span><span class="tag-chip">#Frameworks</span></div>
+      </header>
+
+      <div class="reader-body">
+        <p>La différence entre une réponse IA banale et un livrable de niveau expert ne tient presque jamais au modèle choisi, mais à la précision du cahier des charges fourni dans le prompt.</p>
+        <h2>Les 5 piliers C.R.A.F.T.</h2>
+        <ul class="reader-list">
+          <li>C — Contexte : situation réelle, stack technique, public cible, niveau de maturité.</li>
+          <li>R — Rôle : expertise précise attendue (ex. Architecte Cybersécurité Senior, UX Designer).</li>
+          <li>A — Action : verbe concret et livrable mesurable (auditer, concevoir, refactoriser).</li>
+          <li>F — Format : structure exacte attendue (tableau comparatif, JSON strict, plan en 5 points).</li>
+          <li>T — Tolérances &amp; Contraintes : ce qu&#x27;il faut éviter (pas de jargon inutile, limite de mots, zéro dépendance externe).</li>
+        </ul>
+        <div class="reader-prompt-box">
+          <div class="reader-prompt-bar">
+            <span>⚡ PROMPT — Template Universel C.R.A.F.T. (Tous modèles (Gemini, Claude, GPT, Mistral))</span>
+            <button class="btn btn-sm btn-primary" type="button" data-copy-target="copy-block-1">📋 Copier</button>
+          </div>
+          <pre class="reader-prompt-pre" id="copy-block-1">RÔLE : Agis comme un [métier expert] spécialisé en [domaine].
+CONTEXTE : Je travaille sur [projet] destiné à [audience]. Contraintes actuelles : [contraintes].
+ACTION : Produis [livrable précis] permettant de résoudre [problème].
+FORMAT : Structure la réponse en 1) Synthèse 3 lignes, 2) Plan d&#x27;action priorisé, 3) Exemple concret prêt à l&#x27;emploi.
+CONTRAINTES : Ton direct et pragmatique, pas de remplissage, signale clairement toute hypothèse.</pre>
+        </div>
+        <aside class="reader-callout tip">
+          <strong>💡 Le multiplicateur de qualité</strong>
+          <p>Ajoutez toujours une dernière phrase : « Si une information critique manque pour livrer un résultat fiable, pose-moi au maximum 2 questions précises avant de commencer. »</p>
+        </aside>
+      </div>
+    </article>
+
+    <section class="section" aria-label="Articles complémentaires">
+      <div class="section-head">
+        <div>
+          <h2>Continuer votre lecture</h2>
+          <p>D'autres guides sélectionnés sur l'IA, les prompts et la cybersécurité.</p>
+        </div>
+      </div>
+      <div class="articles-grid">
+          <a class="article-card link-card" href="./prompt-audit-code-securite-express.html">
+            <div class="card-meta-top">
+              <span class="badge badge-prompts">Prompts</span>
+              <span class="card-time">4 min</span>
+            </div>
+            <h3>Le Prompt « Red-Team Express » pour auditer votre code web avant mise en ligne</h3>
+            <p>Un prompt spécialisé AppSec à lancer avant chaque déploiement pour débusquer les failles XSS, secrets exposés, CORS trop permissifs et contrôles d&#x27;accès manquants.</p>
+          </a>
+          <a class="article-card link-card" href="./meilleurs-prompts-ia-gratuits-chatgpt-claude-gemini-2026.html">
+            <div class="card-meta-top">
+              <span class="badge badge-prompts">Prompts</span>
+              <span class="card-time">6 min</span>
+            </div>
+            <h3>Les 10 meilleurs prompts IA (ChatGPT, Claude, Gemini) pour booster votre travail au quotidien</h3>
+            <p>Une sélection prête à copier des meilleurs prompts en français pour rédiger des emails professionnels, résumer un PDF, préparer un entretien, coder plus vite et apprendre un nouveau sujet.</p>
+          </a>
+          <a class="article-card link-card" href="./architecture-multi-agents-mcp-2026.html">
+            <div class="card-meta-top">
+              <span class="badge badge-agents">Agents IA</span>
+              <span class="card-time">7 min</span>
+            </div>
+            <h3>Architecture Multi-Agents &amp; MCP : comment concevoir des agents IA fiables en production</h3>
+            <p>Pourquoi les agents autonomes sans garde-fous échouent en entreprise — et comment structurer un orchestrateur avec le protocole MCP, des droits minimaux et des points de validation humaine.</p>
+          </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>NEURAL LAB</strong> — Blog IA, Prompts, Agents &amp; Cybersécurité · Zéro tracker</div>
+      <div><a class="nav-link" href="../feed.xml">Flux RSS</a></div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

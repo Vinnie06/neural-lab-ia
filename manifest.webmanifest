@@ -1,0 +1,10 @@
+{
+  "name": "Neural Lab — IA, Prompts, Agents & Cybersécurité",
+  "short_name": "Neural Lab IA",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050811",
+  "theme_color": "#00e5ff",
+  "description": "Blog IA francophone : Prompts, Agents IA, Modèles LLM et Cybersécurité."
+}

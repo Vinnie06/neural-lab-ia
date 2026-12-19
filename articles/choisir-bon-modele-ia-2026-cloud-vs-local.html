@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <title>Gemini, Claude, GPT, Mistral ou Ollama local : quel modèle IA choisir selon votre usage ? | Neural Lab IA</title>
+  <meta name="description" content="Arrêtez de tout envoyer au même modèle : découvrez la stratégie hybride qui combine modèles rapides, modèles de raisonnement et LLM locaux privés via Ollama." />
+  <meta name="keywords" content="LLM, Benchmark, Ollama, Local AI, Coût, Modèles IA, Intelligence Artificielle, Prompts IA, Agents IA, Cybersécurité IA" />
+  <link rel="canonical" href="https://vinnie06.github.io/neural-lab-ia/articles/choisir-bon-modele-ia-2026-cloud-vs-local.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:site_name" content="Neural Lab — IA, Prompts, Agents &amp; Cybersécurité" />
+  <meta property="og:title" content="Gemini, Claude, GPT, Mistral ou Ollama local : quel modèle IA choisir selon votre usage ?" />
+  <meta property="og:description" content="Arrêtez de tout envoyer au même modèle : découvrez la stratégie hybride qui combine modèles rapides, modèles de raisonnement et LLM locaux privés via Ollama." />
+  <meta property="og:url" content="https://vinnie06.github.io/neural-lab-ia/articles/choisir-bon-modele-ia-2026-cloud-vs-local.html" />
+  <meta property="og:image" content="https://vinnie06.github.io/neural-lab-ia/assets/og-banner.png" />
+  <meta property="article:published_time" content="2026-12-16" />
+  <meta property="article:section" content="Modèles IA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Gemini, Claude, GPT, Mistral ou Ollama local : quel modèle IA choisir selon votre usage ?" />
+  <meta name="twitter:description" content="Arrêtez de tout envoyer au même modèle : découvrez la stratégie hybride qui combine modèles rapides, modèles de raisonnement et LLM locaux privés via Ollama." />
+  <meta name="twitter:image" content="https://vinnie06.github.io/neural-lab-ia/assets/og-banner.png" />
+  <link rel="alternate" type="application/rss+xml" title="Flux RSS Neural Lab IA" href="../feed.xml" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <script defer src="../js/security.js"></script>
+  <script defer src="../js/article-page.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Gemini, Claude, GPT, Mistral ou Ollama local : quel modèle IA choisir selon votre usage ?", "description": "Arrêtez de tout envoyer au même modèle : découvrez la stratégie hybride qui combine modèles rapides, modèles de raisonnement et LLM locaux privés via Ollama.", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "inLanguage": "fr-FR", "articleSection": "Modèles IA", "keywords": "LLM, Benchmark, Ollama, Local AI, Coût, Modèles IA, Intelligence Artificielle, Prompts IA, Agents IA, Cybersécurité IA", "image": "https://vinnie06.github.io/neural-lab-ia/assets/og-banner.png", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://vinnie06.github.io/neural-lab-ia/articles/choisir-bon-modele-ia-2026-cloud-vs-local.html"}, "author": {"@type": "Person", "name": "Vincent · Neural Lab"}, "publisher": {"@type": "Organization", "name": "Neural Lab"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil Neural Lab", "item": "https://vinnie06.github.io/neural-lab-ia/"}, {"@type": "ListItem", "position": 2, "name": "Modèles IA", "item": "https://vinnie06.github.io/neural-lab-ia/#articles"}, {"@type": "ListItem", "position": 3, "name": "Gemini, Claude, GPT, Mistral ou Ollama local : quel modèle IA choisir selon votre usage ?", "item": "https://vinnie06.github.io/neural-lab-ia/articles/choisir-bon-modele-ia-2026-cloud-vs-local.html"}]}</script>
+</head>
+<body>
+  <div class="read-progress-track"><div class="read-progress-bar" id="page-read-progress"></div></div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="../index.html">
+        <div class="brand-mark">NL</div>
+        <div class="brand-text">
+          <strong>NEURAL LAB</strong>
+          <span>IA · PROMPTS · AGENTS · CYBER</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Navigation">
+        <a class="nav-link" href="../index.html#articles">Tous les articles</a>
+        <a class="nav-link" href="../index.html#prompts">Prompts</a>
+        <a class="nav-link" href="../index.html#modeles">Modèles IA</a>
+        <a class="nav-link" href="../index.html#securite">Sécurité</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-sm btn-ghost" id="theme-toggle" type="button">☀ Clair</button>
+        <button class="btn btn-sm" id="btn-share-article" type="button">🔗 Partager</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container article-page-main">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="../index.html">Accueil</a>
+      <span>›</span>
+      <a href="../index.html#articles">Modèles IA</a>
+      <span>›</span>
+      <span>Gemini, Claude, GPT, Mistral ou Ollama local : quel modèle IA choisir selon votre usage ?</span>
+    </nav>
+
+    <article class="article-full-card">
+      <header class="reader-header">
+        <div class="reader-top-row">
+          <span class="badge badge-models">Modèles IA · Intermédiaire</span>
+          <a class="btn btn-sm" href="../index.html#articles">← Retour au blog</a>
+        </div>
+        <h1 class="reader-title">Gemini, Claude, GPT, Mistral ou Ollama local : quel modèle IA choisir selon votre usage ?</h1>
+        <p class="article-lead">Arrêtez de tout envoyer au même modèle : découvrez la stratégie hybride qui combine modèles rapides, modèles de raisonnement et LLM locaux privés via Ollama.</p>
+        <div class="reader-meta">
+          <span>Publié le <time datetime="2026-12-16">16/12/2026</time></span>
+          <span>Temps de lecture : 6 min</span>
+          <span>Par Vincent · Neural Lab</span>
+        </div>
+        <div class="card-tags article-tags-row"><span class="tag-chip">#LLM</span><span class="tag-chip">#Benchmark</span><span class="tag-chip">#Ollama</span><span class="tag-chip">#Local AI</span><span class="tag-chip">#Coût</span></div>
+      </header>
+
+      <div class="reader-body">
+        <p>Utiliser un modèle frontier ultra-coûteux pour trier un JSON ou résumer un email est du gaspillage ; à l&#x27;inverse, confier une architecture de sécurité complexe à un petit modèle 7B expose à des angles morts. L&#x27;approche professionnelle repose sur le routage intelligent.</p>
+        <h2>La règle des 3 étages (Routage IA)</h2>
+        <ul class="reader-list">
+          <li>Étage 1 — Local / Privé (Ollama : Qwen 3 8B, Llama 3.3, Mistral) : données confidentielles, brouillons hors-ligne, résumés internes à coût zéro.</li>
+          <li>Étage 2 — Rapide &amp; Multimodal (Gemini 2.5 Flash, GPT-5 mini) : automatisations quotidiennes, génération d&#x27;articles, analyse d&#x27;images/vidéos, très faible latence.</li>
+          <li>Étage 3 — Raisonnement &amp; Code Complexe (Claude 4 Sonnet, Gemini 2.5 Pro, GPT-5) : architecture logicielle, audit sécurité, débogage multi-fichiers.</li>
+        </ul>
+        <aside class="reader-callout ">
+          <strong>💡 Astuce Budget API</strong>
+          <p>En routant 80 % de vos tâches répétitives vers des modèles Flash ou Ollama local, vous divisez généralement votre facture API par 5 à 10 sans perdre en qualité finale.</p>
+        </aside>
+      </div>
+    </article>
+
+    <section class="section" aria-label="Articles complémentaires">
+      <div class="section-head">
+        <div>
+          <h2>Continuer votre lecture</h2>
+          <p>D'autres guides sélectionnés sur l'IA, les prompts et la cybersécurité.</p>
+        </div>
+      </div>
+      <div class="articles-grid">
+          <a class="article-card link-card" href="./architecture-multi-agents-mcp-2026.html">
+            <div class="card-meta-top">
+              <span class="badge badge-agents">Agents IA</span>
+              <span class="card-time">7 min</span>
+            </div>
+            <h3>Architecture Multi-Agents &amp; MCP : comment concevoir des agents IA fiables en production</h3>
+            <p>Pourquoi les agents autonomes sans garde-fous échouent en entreprise — et comment structurer un orchestrateur avec le protocole MCP, des droits minimaux et des points de validation humaine.</p>
+          </a>
+          <a class="article-card link-card" href="./securiser-applications-ia-owasp-llm.html">
+            <div class="card-meta-top">
+              <span class="badge badge-cyber">Cybersécurité</span>
+              <span class="card-time">8 min</span>
+            </div>
+            <h3>Cybersécurité IA : défendre vos apps contre l&#x27;Injection de Prompt et les fuites de clés API</h3>
+            <p>Checklist concrète issue de l&#x27;OWASP Top 10 pour LLM : bloquer les injections indirectes, protéger vos clés API dans .env et verrouiller vos interfaces web avec une CSP stricte.</p>
+          </a>
+          <a class="article-card link-card" href="./methode-craft-prompts-haute-precision.html">
+            <div class="card-meta-top">
+              <span class="badge badge-prompts">Prompts</span>
+              <span class="card-time">5 min</span>
+            </div>
+            <h3>Méthode C.R.A.F.T. : structurer des prompts qui produisent du résultat du premier coup</h3>
+            <p>Fini les réponses génériques : découvrez le cadre en 5 blocs (Contexte, Rôle, Action, Format, Tests/Contraintes) avec un modèle copiable et réutilisable pour tous vos projets.</p>
+          </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>NEURAL LAB</strong> — Blog IA, Prompts, Agents &amp; Cybersécurité · Zéro tracker</div>
+      <div><a class="nav-link" href="../feed.xml">Flux RSS</a></div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
