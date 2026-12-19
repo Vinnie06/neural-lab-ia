@@ -6,7 +6,14 @@
     <atom:link href="https://vinnie06.github.io/neural-lab-ia/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides pratiques IA, prompts prêts à copier, comparatif modèles LLM, agents IA MCP et cybersécurité IA en français.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:32:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:38:18 +0000</lastBuildDate>
+    <item>
+      <title>Affiner les Modèles IA : Guide Complet du Fine-Tuning sur Mesure</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/affiner-les-modeles-ia-guide-complet-du-fine-tuning-sur-mesure.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/affiner-les-modeles-ia-guide-complet-du-fine-tuning-sur-mesure.html</guid>
+      <category>Modèles IA</category>
+      <description>Découvrez comment personnaliser un modèle de langage grâce au fine-tuning pour l&#x27;adapter précisément à votre métier, vos données et votre ton éditorial.</description>
+    </item>
     <item>
       <title>Architecture Multi-Agents &amp; MCP : comment concevoir des agents IA fiables en production</title>
       <link>https://vinnie06.github.io/neural-lab-ia/articles/architecture-multi-agents-mcp-2026.html</link>

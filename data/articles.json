@@ -1,5 +1,65 @@
 [
   {
+    "id": "affiner-les-modeles-ia-guide-complet-du-fine-tuning-sur-mesure",
+    "title": "Affiner les Modèles IA : Guide Complet du Fine-Tuning sur Mesure",
+    "category": "Modèles IA",
+    "level": "Avancé",
+    "readMinutes": 3,
+    "date": "2026-12-19",
+    "author": "Vincent · Neural Lab",
+    "featured": false,
+    "tags": [
+      "Modèles IA",
+      "Fine-Tuning",
+      "Machine Learning",
+      "Optimisation"
+    ],
+    "summary": "Découvrez comment personnaliser un modèle de langage grâce au fine-tuning pour l'adapter précisément à votre métier, vos données et votre ton éditorial.",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Le prompt engineering a ses limites lorsque vous devez traiter des volumes massifs de données hautement spécialisées ou imposer un style d'écriture d'entreprise strict. C'est là que le fine-tuning intervient. En réentraînant les poids d'un modèle open source ou propriétaire sur un jeu de données ciblées, vous transformez une IA généraliste en un expert sectoriel ultra-performant."
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi et quand passer au Fine-Tuning ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Contrairement au RAG (Retrieval-Augmented Generation) qui cherche des informations à la volée dans une base documentaire, le fine-tuning modifie le comportement intrinsèque du modèle. Voici les cas d'usage idéaux pour envisager cette démarche :"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Adopter un jargon technique ou un vocabulaire interne très spécifique à votre industrie.",
+          "Automatiser des tâches de classification de texte avec un taux de précision supérieur à 98 %.",
+          "Réduire drastiquement la taille des prompts en intégrant le contexte directement dans les poids du modèle.",
+          "Générer des structures de sortie complexes et répétitives (comme du JSON ou du code propriétaire) sans erreur de syntaxe."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Préparer son jeu de données d'entraînement au format JSONL"
+      },
+      {
+        "type": "paragraph",
+        "text": "La réussite de votre fine-tuning repose entièrement sur la qualité de votre dataset. Oubliez la quantité : 500 exemples parfaits surpassent largement 10 000 exemples bruités. Chaque ligne doit suivre une structure de dialogue claire."
+      },
+      {
+        "type": "prompt",
+        "label": "Exemple de format d'entraînement JSONL",
+        "model": "Mistral / Llama 3",
+        "text": "{\"messages\": [{\"role\": \"system\", \"content\": \"Tu es un expert en cybersécurité industrielle.\"}, {\"role\": \"user\", \"content\": \"Comment analyser ce log anormal ? [LOG]\"}, {\"role\": \"assistant\", \"content\": \"Ce log indique une tentative de force brute sur le port SSH...\"}]}"
+      },
+      {
+        "type": "callout",
+        "variant": "security",
+        "title": "Attention aux fuites de données sensibles",
+        "text": "Ne poussez jamais de données clients non anonymisées ou de secrets industriels (clés API, mots de passe) dans un jeu de données de fine-tuning, car le modèle mémorise ces informations et peut les restituer textuellement lors de ses inférences."
+      }
+    ]
+  },
+  {
     "id": "architecture-multi-agents-mcp-2026",
     "title": "Architecture Multi-Agents & MCP : comment concevoir des agents IA fiables en production",
     "category": "Agents IA",
@@ -8,7 +68,12 @@
     "date": "2026-12-19",
     "author": "Vincent · Neural Lab",
     "featured": true,
-    "tags": ["MCP", "Multi-Agents", "Orchestration", "Human-in-the-Loop"],
+    "tags": [
+      "MCP",
+      "Multi-Agents",
+      "Orchestration",
+      "Human-in-the-Loop"
+    ],
     "summary": "Pourquoi les agents autonomes sans garde-fous échouent en entreprise — et comment structurer un orchestrateur avec le protocole MCP, des droits minimaux et des points de validation humaine.",
     "blocks": [
       {
@@ -66,7 +131,12 @@
     "date": "2026-12-18",
     "author": "Vincent · Neural Lab",
     "featured": false,
-    "tags": ["OWASP LLM", "Prompt Injection", "Secrets", "CSP"],
+    "tags": [
+      "OWASP LLM",
+      "Prompt Injection",
+      "Secrets",
+      "CSP"
+    ],
     "summary": "Checklist concrète issue de l'OWASP Top 10 pour LLM : bloquer les injections indirectes, protéger vos clés API dans .env et verrouiller vos interfaces web avec une CSP stricte.",
     "blocks": [
       {
@@ -116,7 +186,11 @@
     "date": "2026-12-17",
     "author": "Vincent · Neural Lab",
     "featured": false,
-    "tags": ["Prompt Engineering", "Productivité", "Frameworks"],
+    "tags": [
+      "Prompt Engineering",
+      "Productivité",
+      "Frameworks"
+    ],
     "summary": "Fini les réponses génériques : découvrez le cadre en 5 blocs (Contexte, Rôle, Action, Format, Tests/Contraintes) avec un modèle copiable et réutilisable pour tous vos projets.",
     "blocks": [
       {
@@ -160,7 +234,13 @@
     "date": "2026-12-16",
     "author": "Vincent · Neural Lab",
     "featured": false,
-    "tags": ["LLM", "Benchmark", "Ollama", "Local AI", "Coût"],
+    "tags": [
+      "LLM",
+      "Benchmark",
+      "Ollama",
+      "Local AI",
+      "Coût"
+    ],
     "summary": "Arrêtez de tout envoyer au même modèle : découvrez la stratégie hybride qui combine modèles rapides, modèles de raisonnement et LLM locaux privés via Ollama.",
     "blocks": [
       {
@@ -196,7 +276,12 @@
     "date": "2026-12-15",
     "author": "Vincent · Neural Lab",
     "featured": false,
-    "tags": ["Ollama", "Vie privée", "RGPD", "Local"],
+    "tags": [
+      "Ollama",
+      "Vie privée",
+      "RGPD",
+      "Local"
+    ],
     "summary": "Comment déployer des modèles performants directement sur votre PC Windows pour traiter des documents sensibles (contrats, factures, code privé) sans qu'un seul octet ne quitte votre machine.",
     "blocks": [
       {
@@ -237,7 +322,12 @@
     "date": "2026-12-14",
     "author": "Vincent · Neural Lab",
     "featured": false,
-    "tags": ["Automatisation", "Contrôle Qualité", "SEO", "Pipeline"],
+    "tags": [
+      "Automatisation",
+      "Contrôle Qualité",
+      "SEO",
+      "Pipeline"
+    ],
     "summary": "Générer du contenu automatiquement sans surveiller la qualité détruit la crédibilité d'un site. Voici comment séparer l'Agent Rédacteur de l'Agent Contrôleur avec verrou de sécurité.",
     "blocks": [
       {
@@ -274,7 +364,11 @@
     "date": "2026-12-12",
     "author": "Vincent · Neural Lab",
     "featured": false,
-    "tags": ["Productivité", "Méthodologie", "Esprit Critique"],
+    "tags": [
+      "Productivité",
+      "Méthodologie",
+      "Esprit Critique"
+    ],
     "summary": "Les meilleures pratiques terrain pour transformer l'IA en véritable copilote de travail : bibliothèque de prompts, relecture inversée et hygiène cognitive.",
     "blocks": [
       {
@@ -308,7 +402,12 @@
     "date": "2026-12-10",
     "author": "Vincent · Neural Lab",
     "featured": false,
-    "tags": ["Red-Team", "Audit Code", "XSS", "Sécurité Web"],
+    "tags": [
+      "Red-Team",
+      "Audit Code",
+      "XSS",
+      "Sécurité Web"
+    ],
     "summary": "Un prompt spécialisé AppSec à lancer avant chaque déploiement pour débusquer les failles XSS, secrets exposés, CORS trop permissifs et contrôles d'accès manquants.",
     "blocks": [
       {
@@ -338,7 +437,13 @@
     "date": "2026-12-19",
     "author": "Vincent · Neural Lab",
     "featured": false,
-    "tags": ["Prompts ChatGPT", "Claude", "Gemini", "Productivité", "Débutant"],
+    "tags": [
+      "Prompts ChatGPT",
+      "Claude",
+      "Gemini",
+      "Productivité",
+      "Débutant"
+    ],
     "summary": "Une sélection prête à copier des meilleurs prompts en français pour rédiger des emails professionnels, résumer un PDF, préparer un entretien, coder plus vite et apprendre un nouveau sujet.",
     "blocks": [
       {
@@ -394,7 +499,12 @@
     "date": "2026-12-18",
     "author": "Vincent · Neural Lab",
     "featured": false,
-    "tags": ["Intelligence Artificielle", "Guide Débutant", "Outils Gratuits", "Cybersécurité"],
+    "tags": [
+      "Intelligence Artificielle",
+      "Guide Débutant",
+      "Outils Gratuits",
+      "Cybersécurité"
+    ],
     "summary": "Comprendre simplement les modèles IA (LLM), les agents autonomes, les meilleurs outils gratuits pour démarrer et les 5 règles de sécurité indispensables pour protéger vos données personnelles.",
     "blocks": [
       {
