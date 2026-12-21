@@ -6,7 +6,14 @@
     <atom:link href="https://vinnie06.github.io/neural-lab-ia/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides pratiques IA, prompts prêts à copier, comparatif modèles LLM, agents IA MCP et cybersécurité IA en français.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:38:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:20:06 +0000</lastBuildDate>
+    <item>
+      <title>Mémoire Persistante des Agents IA : Transformer un LLM en Assistant Autonome</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/memoire-persistante-des-agents-ia-transformer-un-llm-en-assistant-au.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/memoire-persistante-des-agents-ia-transformer-un-llm-en-assistant-au.html</guid>
+      <category>Agents IA</category>
+      <description>Découvrez comment doter vos agents IA d&#x27;une mémoire persistante à long terme pour retenir les préférences utilisateur, éviter les répétitions et gagner en autonomie.</description>
+    </item>
     <item>
       <title>Affiner les Modèles IA : Guide Complet du Fine-Tuning sur Mesure</title>
       <link>https://vinnie06.github.io/neural-lab-ia/articles/affiner-les-modeles-ia-guide-complet-du-fine-tuning-sur-mesure.html</link>
