@@ -6,7 +6,14 @@
     <atom:link href="https://vinnie06.github.io/neural-lab-ia/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides pratiques IA, prompts prêts à copier, comparatif modèles LLM, agents IA MCP et cybersécurité IA en français.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:20:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:00:05 +0000</lastBuildDate>
+    <item>
+      <title>Attaques par empoisonnement de données : sécuriser vos bases RAG</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/attaques-par-empoisonnement-de-donnees-securiser-vos-bases-rag.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/attaques-par-empoisonnement-de-donnees-securiser-vos-bases-rag.html</guid>
+      <category>Cybersécurité</category>
+      <description>Découvrez comment neutraliser les attaques par empoisonnement de données ciblant les architectures RAG et protégez vos LLM contre les corruptions de contexte.</description>
+    </item>
     <item>
       <title>Mémoire Persistante des Agents IA : Transformer un LLM en Assistant Autonome</title>
       <link>https://vinnie06.github.io/neural-lab-ia/articles/memoire-persistante-des-agents-ia-transformer-un-llm-en-assistant-au.html</link>

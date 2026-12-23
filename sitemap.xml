@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vinnie06.github.io/neural-lab-ia/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://vinnie06.github.io/neural-lab-ia/articles/attaques-par-empoisonnement-de-donnees-securiser-vos-bases-rag.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://vinnie06.github.io/neural-lab-ia/articles/memoire-persistante-des-agents-ia-transformer-un-llm-en-assistant-au.html</loc>
