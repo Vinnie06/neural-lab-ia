@@ -18,6 +18,8 @@ import re
 import subprocess
 import sys
 import unicodedata
+import urllib.parse
+import xml.etree.ElementTree as ET
 from datetime import datetime
 from pathlib import Path
 import requests
@@ -37,8 +39,38 @@ ENV_SEARCH_PATHS = [
 
 REPO_OWNER = "Vinnie06"
 REPO_NAME = "neural-lab-ia"
-CATEGORIES = ["Prompts", "Agents IA", "Cybersécurité", "Modèles IA", "Conseils"]
+CATEGORIES = [
+    "Actualité IA",
+    "Nouveautés IA",
+    "Dangers IA",
+    "Prompts",
+    "Agents IA",
+    "Cybersécurité",
+    "Modèles IA",
+    "Conseils",
+]
 ALLOWED_BLOCK_TYPES = {"heading", "paragraph", "list", "prompt", "code", "callout"}
+
+NEWS_RSS_QUERIES = {
+    "Actualité IA": [
+        "intelligence artificielle actualité annonce 2026",
+        "OpenAI Anthropic Google Gemini Mistral IA actualité",
+    ],
+    "Nouveautés IA": [
+        "intelligence artificielle nouveauté nouveau modèle outil gratuit",
+        "nouvelle IA open source agent automatisation sortie",
+    ],
+    "Dangers IA": [
+        "intelligence artificielle danger risque arnaque deepfake",
+        "IA vie privée fuite données cyberattaque réglementation",
+    ],
+    "Cybersécurité": [
+        "cybersécurité intelligence artificielle attaque vulnérabilité",
+    ],
+    "Modèles IA": [
+        "nouveau modèle LLM Gemini Claude GPT Mistral Qwen Llama",
+    ],
+}
 
 
 def log(msg: str):
@@ -81,15 +113,65 @@ def strip_html_tags(text: str) -> str:
     return re.sub(r"<\s*/?\s*script[^>]*>", "", str(text or ""), flags=re.IGNORECASE).strip()
 
 
+def _significant_words(text: str) -> set[str]:
+    stop = {
+        "pour", "avec", "dans", "sans", "comment", "votre", "vous", "plus", "tout", "tous",
+        "cette", "sont", "mais", "comme", "faire", "guide", "complet", "2025", "2026", "2027",
+        "intelligence", "artificielle", "article", "meilleurs", "meilleur",
+    }
+    words = [w for w in slugify(text).split("-") if len(w) >= 4 and w not in stop]
+    return set(words)
+
+
 def is_duplicate(title: str, existing_articles: list[dict]) -> tuple[bool, str]:
     t_norm = slugify(title)
+    t_words = _significant_words(title)
     for art in existing_articles:
         ex_title = art.get("title", "")
         ex_norm = slugify(ex_title)
         ratio = difflib.SequenceMatcher(None, t_norm, ex_norm).ratio()
-        if ratio >= 0.56 or t_norm == ex_norm:
+        if ratio >= 0.52 or t_norm == ex_norm:
             return True, f"Trop proche ({ratio:.2f}) de '{ex_title}'"
+        ex_words = _significant_words(ex_title)
+        if t_words and ex_words:
+            overlap = len(t_words & ex_words) / max(1, min(len(t_words), len(ex_words)))
+            if overlap >= 0.65 and len(t_words & ex_words) >= 3:
+                return True, f"Sujet trop similaire ({overlap:.0%}) à '{ex_title}'"
     return False, ""
+
+
+def fetch_live_ai_news(category: str, max_items: int = 8) -> list[str]:
+    """Récupère les derniers titres réels d'actualité IA francophone (Google News RSS, 0 €, sans clé API)."""
+    queries = NEWS_RSS_QUERIES.get(category) or NEWS_RSS_QUERIES["Actualité IA"]
+    headlines: list[str] = []
+    seen = set()
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; NeuralLabBot/2.0)"}
+    for q in queries:
+        try:
+            url = (
+                "https://news.google.com/rss/search?"
+                f"q={urllib.parse.quote(q)}&hl=fr&gl=FR&ceid=FR:fr"
+            )
+            r = requests.get(url, headers=headers, timeout=12)
+            if not r.ok:
+                continue
+            root = ET.fromstring(r.content)
+            for item in root.findall(".//item")[:10]:
+                title_el = item.find("title")
+                pub_el = item.find("pubDate")
+                if title_el is None or not title_el.text:
+                    continue
+                t = re.sub(r"\s+-\s+[^-]+$", "", title_el.text.strip()).strip()
+                key = slugify(t)[:42]
+                if t and key not in seen:
+                    seen.add(key)
+                    pub = (pub_el.text[:16] if (pub_el is not None and pub_el.text) else "")
+                    headlines.append(f"- {t}" + (f" ({pub})" if pub else ""))
+                    if len(headlines) >= max_items:
+                        return headlines
+        except Exception as exc:
+            log(f"Flux actu RSS ignoré ({str(exc)[:60]})")
+    return headlines
 
 
 def pick_category(articles: list[dict], requested: str | None) -> str:
@@ -179,18 +261,42 @@ def sanitize_article(raw: dict, category: str) -> dict:
     }
 
 
-def generate_with_gemini(api_key: str, category: str, existing_titles: list[str]) -> dict:
-    titles_str = "\n".join(f"- {t}" for t in existing_titles[:40])
-    prompt = f"""Tu es un rédacteur technique senior, expert en Intelligence Artificielle, Prompt Engineering, Agents IA et Cybersécurité IA.
-Rédige UN article 100 % inédit en français pour le blog Neural Lab dans la catégorie exacte : "{category}".
+def generate_with_gemini(
+    api_key: str,
+    category: str,
+    existing_titles: list[str],
+    live_news: list[str] | None = None,
+) -> dict:
+    titles_str = "\n".join(f"- {t}" for t in existing_titles[:60])
+    news_block = ""
+    if live_news:
+        news_block = (
+            "\nACTUALITÉS IA RÉCENTES DÉTECTÉES EN DIRECT (inspire-toi d'UN de ces sujets réels s'il n'est pas déjà couvert ci-dessous) :\n"
+            + "\n".join(live_news[:8])
+            + "\n"
+        )
 
-Sujets DÉJÀ publiés (INTERDICTION de répéter ou reformuler ces sujets) :
+    angle_hint = ""
+    if category == "Actualité IA":
+        angle_hint = "Angle éditorial : décryptage clair d'une actualité IA majeure du moment, ce que ça change concrètement pour les particuliers/entreprises, et comment en tirer parti dès aujourd'hui."
+    elif category == "Nouveautés IA":
+        angle_hint = "Angle éditorial : présentation concrète d'une nouveauté IA (nouveau modèle, outil gratuit/open-source, fonctionnalité récente) avec cas d'usage pratiques immédiats."
+    elif category == "Dangers IA":
+        angle_hint = "Angle éditorial : enquête pédagogique et alerte concrète sur un danger réel de l'IA (arnaques vocales/clonage, deepfakes, fuites de données, manipulation, dépendance, failles de confidentialité) + 5 réflexes concrets pour se protéger immédiatement."
+
+    today_fr = datetime.now().strftime("%d/%m/%Y")
+    prompt = f"""Tu es un rédacteur technique senior et journaliste IA, expert en Intelligence Artificielle, Nouveautés Tech, Risques/Dangers de l'IA, Prompt Engineering, Agents IA et Cybersécurité.
+Date du jour : {today_fr}.
+Rédige UN article 100 % inédit en français pour le blog Neural Lab dans la catégorie exacte : "{category}".
+{angle_hint}
+{news_block}
+Sujets DÉJÀ publiés (INTERDICTION ABSOLUE de répéter, recycler ou reformuler l'un de ces sujets) :
 {titles_str}
 
 Exigences SEO & Qualité :
-- Titre accrocheur orienté recherche Google France 2026 (55 à 85 caractères max).
+- Titre accrocheur orienté recherche Google France (55 à 85 caractères max).
 - Résumé (summary) clair et incitatif (135 à 210 caractères) incluant des mots-clés naturels.
-- Contenu concret, pédagogique, actionnable immédiatement (zéro blabla creux).
+- Contenu concret, pédagogique, actionnable immédiatement (zéro blabla creux, zéro date inventée).
 - Inclure OBLIGATOIREMENT : 1 introduction (paragraph), 2 à 3 sous-titres (heading), au moins 1 liste pratique (list), au moins 1 bloc "prompt" prêt à copier OU 1 bloc "code", et 1 bloc "callout" (variant "security" ou "tip").
 - Zéro balise HTML dans les textes.
 
@@ -279,12 +385,16 @@ def main() -> int:
     existing = json.loads(ARTICLES_PATH.read_text(encoding="utf-8"))
     existing_titles = [a.get("title", "") for a in existing]
     category = pick_category(existing, args.category)
-    log(f"Démarrage génération Neural Lab IA | Catégorie ciblée : {category} ({len(existing)} articles existants)")
+    live_news = fetch_live_ai_news(category)
+    log(
+        f"Démarrage génération Neural Lab IA | Catégorie ciblée : {category} "
+        f"({len(existing)} articles existants, {len(live_news)} actus RSS détectées)"
+    )
 
     article = None
     for attempt in range(1, 4):
         try:
-            raw = generate_with_gemini(api_key, category, existing_titles)
+            raw = generate_with_gemini(api_key, category, existing_titles, live_news=live_news)
             cand = sanitize_article(raw, category)
             dup, reason = is_duplicate(cand["title"], existing)
             if dup:

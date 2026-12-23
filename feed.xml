@@ -6,7 +6,28 @@
     <atom:link href="https://vinnie06.github.io/neural-lab-ia/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides pratiques IA, prompts prêts à copier, comparatif modèles LLM, agents IA MCP et cybersécurité IA en français.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:00:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:03:16 +0000</lastBuildDate>
+    <item>
+      <title>Arnaques aux deepfakes et voix clonées : la menace invisible de 2026</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/arnaques-aux-deepfakes-et-voix-clonees-la-menace-invisible-de-2026.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/arnaques-aux-deepfakes-et-voix-clonees-la-menace-invisible-de-2026.html</guid>
+      <category>Dangers IA</category>
+      <description>Enquête sur l&#x27;explosion des fraudes par deepfake et clonage vocal en 2026. Découvrez les risques réels et 5 réflexes immédiats pour vous protéger.</description>
+    </item>
+    <item>
+      <title>Muse Video 2 de Meta : Générez des vidéos réalistes gratuitement</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/muse-video-2-de-meta-generez-des-videos-realistes-gratuitement.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/muse-video-2-de-meta-generez-des-videos-realistes-gratuitement.html</guid>
+      <category>Nouveautés IA</category>
+      <description>Découvrez Muse Video 2, le nouveau modèle de Meta qui repousse les limites du réalisme en génération vidéo par IA. Cas d&#x27;usage pratiques et prompt inclus.</description>
+    </item>
+    <item>
+      <title>Mistral 5 : décryptage du nouveau vent de l&#x27;IA européenne</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/mistral-5-decryptage-du-nouveau-vent-de-l-ia-europeenne.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/mistral-5-decryptage-du-nouveau-vent-de-l-ia-europeenne.html</guid>
+      <category>Actualité IA</category>
+      <description>Découvrez Mistral 5 et la nouvelle rafale de nouveautés de Mistral AI. Ce que ça change concrètement pour les entreprises et comment en tirer parti dès aujourd&#x27;hui.</description>
+    </item>
     <item>
       <title>Attaques par empoisonnement de données : sécuriser vos bases RAG</title>
       <link>https://vinnie06.github.io/neural-lab-ia/articles/attaques-par-empoisonnement-de-donnees-securiser-vos-bases-rag.html</link>

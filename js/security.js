@@ -49,10 +49,10 @@ window.NeuralSec = (function () {
 
   function categoryBadgeClass(category) {
     const c = String(category || '').toLowerCase();
-    if (c.includes('agent')) return 'badge badge-agents';
-    if (c.includes('cyber') || c.includes('sécur')) return 'badge badge-cyber';
+    if (c.includes('danger') || c.includes('risque') || c.includes('cyber') || c.includes('sécur')) return 'badge badge-cyber';
+    if (c.includes('actualit') || c.includes('agent')) return 'badge badge-agents';
+    if (c.includes('nouveaut') || c.includes('modèle') || c.includes('modele')) return 'badge badge-models';
     if (c.includes('prompt')) return 'badge badge-prompts';
-    if (c.includes('modèle') || c.includes('modele')) return 'badge badge-models';
     return 'badge badge-tips';
   }
 

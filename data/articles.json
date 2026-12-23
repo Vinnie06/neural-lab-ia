@@ -1,5 +1,178 @@
 [
   {
+    "id": "arnaques-aux-deepfakes-et-voix-clonees-la-menace-invisible-de-2026",
+    "title": "Arnaques aux deepfakes et voix clonées : la menace invisible de 2026",
+    "category": "Dangers IA",
+    "level": "Débutant",
+    "readMinutes": 3,
+    "date": "2026-12-23",
+    "author": "Vincent · Neural Lab",
+    "featured": false,
+    "tags": [
+      "Dangers IA",
+      "Deepfake",
+      "Cybersécurité",
+      "Arnaques vocales"
+    ],
+    "summary": "Enquête sur l'explosion des fraudes par deepfake et clonage vocal en 2026. Découvrez les risques réels et 5 réflexes immédiats pour vous protéger.",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "En cette fin d'année 2026, les autorités comme INTERPOL tirent la sonnette d'alarme : les arnaques basées sur l'intelligence artificielle et les hypertrucages (deepfakes) connaissent une progression fulgurante. En France, la fraude aux faux PDG et aux fausses voix a bondi de manière spectaculaire, ciblant aussi bien les grandes entreprises que les particuliers. Il ne s'agit plus de science-fiction, mais d'une cybercriminalité industrielle automatisée."
+      },
+      {
+        "type": "heading",
+        "text": "Comment fonctionne le piège du clonage vocal et visuel ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Il suffit parfois de trois secondes d'un extrait audio capturé sur les réseaux sociaux, un podcast ou une vidéo familiale pour qu'un algorithme malveillant clone parfaitement la voix d'un proche ou d'un dirigeant d'entreprise. Les criminels utilisent ces technologies pour passer des appels téléphoniques ultra-convaincants, simulant une urgence médicale, un enlèvement ou un ordre de virement bancaire urgent."
+      },
+      {
+        "type": "heading",
+        "text": "5 réflexes immédiats pour se protéger des deepfakes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Instaurez un mot de passe ou un code secret familial, une phrase convenue qu'aucun deepfake ne peut deviner.",
+          "Raccrochez et rappelez systématiquement la personne sur son numéro habituel si elle vous demande de l'argent ou des infos sensibles.",
+          "Méfiez-vous des demandes urgentes ou secrètes : les fraudeurs jouent toujours sur la panique et la précipitation.",
+          "Limitez l'exposition de votre voix et de votre visage en mode public sur les réseaux sociaux et les plateformes professionnelles.",
+          "Formez vos équipes et vos proches à identifier ces menaces invisibles mais bien réelles."
+        ]
+      },
+      {
+        "type": "prompt",
+        "label": "Prompt de simulation d'audit de sécurité interne",
+        "model": "ChatGPT / Claude",
+        "text": "Agis en expert en cybersécurité. Rédige un protocole de vérification en 3 étapes destiné à mes collaborateurs pour contrer toute tentative d'arnaque au faux ordre de virement par deepfake vocal. Sois concis, direct et opérationnel."
+      },
+      {
+        "type": "callout",
+        "variant": "security",
+        "title": "Alerte Sécurité Maximum",
+        "text": "Aucune voix au téléphone n'est une preuve absolue d'identité en 2026. Face à un doute, le seul moyen de déjouer l'arnaque est de couper la communication et d'initier un autre canal de contact officiel."
+      }
+    ]
+  },
+  {
+    "id": "muse-video-2-de-meta-generez-des-videos-realistes-gratuitement",
+    "title": "Muse Video 2 de Meta : Générez des vidéos réalistes gratuitement",
+    "category": "Nouveautés IA",
+    "level": "Intermédiaire",
+    "readMinutes": 3,
+    "date": "2026-12-23",
+    "author": "Vincent · Neural Lab",
+    "featured": false,
+    "tags": [
+      "Meta",
+      "Muse Video 2",
+      "Nouveautés IA",
+      "Génération Vidéo"
+    ],
+    "summary": "Découvrez Muse Video 2, le nouveau modèle de Meta qui repousse les limites du réalisme en génération vidéo par IA. Cas d'usage pratiques et prompt inclus.",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "La course à la génération de vidéos par intelligence artificielle franchit un nouveau cap avec l'arrivée de Muse Video 2, développé par les équipes de Meta. Ce modèle révolutionnaire bouscule le marché en proposant un niveau de réalisme saisissant, une fluidité accrue des mouvements et une gestion optimisée de la physique des objets. Conçu pour les créateurs de contenu, les marketeurs et les développeurs, cet outil intègre des fonctionnalités avancées tout en restant accessible pour dynamiser vos projets multimédias sans nécessiter de compétences techniques pointues."
+      },
+      {
+        "type": "heading",
+        "text": "Les cas d'usage pratiques immédiats avec Muse Video 2"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Création de teasers publicitaires ultra-réalistes pour les réseaux sociaux à partir de simples visuels fixes.",
+          "Prototypage rapide de scènes pour des storyboards de films ou de clips vidéo.",
+          "Animation de fonds d'écran dynamiques et de bannières web immersives pour des sites e-commerce.",
+          "Génération de séquences B-roll de haute qualité pour enrichir vos documentaires ou vidéos YouTube."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Comment structurer votre prompt pour Muse Video 2"
+      },
+      {
+        "type": "prompt",
+        "label": "Prompt de génération cinématique",
+        "model": "Muse Video 2",
+        "text": "Generate a cinematic 4K shot of a futuristic Tokyo street at twilight in the rain. Neon lights reflecting on wet asphalt, slow motion camera movement zooming in on a glowing autonomous delivery drone passing by, highly detailed textures, photorealistic, 60fps."
+      },
+      {
+        "type": "heading",
+        "text": "Conseil d'expert pour optimiser vos rendus"
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Maîtrisez la temporalité et le mouvement",
+        "text": "Pour éviter les effets de distorsion visuelle fréquents dans la vidéo par IA, décrivez précisément le type de mouvement de caméra souhaité (zoom in, pan, drone shot) et spécifiez l'éclairage dès le début de votre prompt. Les modèles comme Muse Video 2 réagissent particulièrement bien aux indices de texture et de cadence d'affichage."
+      }
+    ]
+  },
+  {
+    "id": "mistral-5-decryptage-du-nouveau-vent-de-l-ia-europeenne",
+    "title": "Mistral 5 : décryptage du nouveau vent de l'IA européenne",
+    "category": "Actualité IA",
+    "level": "Intermédiaire",
+    "readMinutes": 3,
+    "date": "2026-12-23",
+    "author": "Vincent · Neural Lab",
+    "featured": false,
+    "tags": [
+      "Mistral AI",
+      "Actualité IA",
+      "IA Européenne",
+      "Mistral 5"
+    ],
+    "summary": "Découvrez Mistral 5 et la nouvelle rafale de nouveautés de Mistral AI. Ce que ça change concrètement pour les entreprises et comment en tirer parti dès aujourd'hui.",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "La scène technologique européenne vient de franchir un nouveau cap majeur avec l'arrivée de Mistral 5 et une série d'annonces phares de la part de Mistral AI. Ce vent nouveau confirme la position de la pépite française et européenne sur l'échiquier mondial de l'intelligence artificielle, proposant des modèles toujours plus performants, souverains et adaptés aux exigences strictes de nos entreprises."
+      },
+      {
+        "type": "heading",
+        "text": "Qu'est-ce que Mistral 5 change concrètement pour vous ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pour les particuliers comme pour les professionnels, cette nouvelle génération redéfinit le rapport coût-performance des modèles ouverts et propriétaires. L'accent est mis sur l'efficacité, la réduction de la latence et une meilleure maîtrise des coûts d'infrastructure, que ce soit via le cloud ou en déploiement sur site."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Des performances accrues en raisonnement logique et en programmation informatique.",
+          "Une conformité renforcée avec les régulations européennes (notamment l'AI Act et le RGPD).",
+          "Une latence optimisée permettant l'intégration fluide dans des architectures d'agents autonomes.",
+          "Des options de déploiement flexibles garantissant la souveraineté totale des données d'entreprise."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Comment en tirer parti dès aujourd'hui"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pour exploiter au mieux cette nouvelle mouture dans vos flux de travail, vous devez adapter vos prompts et vos intégrations API pour tirer profit de la structure affinée du modèle. Voici un prompt stratégique pour tester les capacités de Mistral 5 sur un cas d'usage métier."
+      },
+      {
+        "type": "prompt",
+        "label": "Prompt d'audit de processus métier pour Mistral 5",
+        "model": "Mistral 5 / Large",
+        "text": "Agis en tant qu'expert en optimisation des processus d'entreprise. Analyse le workflow suivant : [Décrire votre processus actuel]. Identifie 3 goulots d'étranglement majeurs et propose une refonte étape par étape en intégrant des automatisations par agents IA, tout en respectant une stricte conformité RGPD."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Conseil d'expert Neural Lab",
+        "text": "Avant de migrer l'ensemble de vos applications critiques vers Mistral 5, réalisez un benchmark interne en comparant les résultats avec vos modèles précédents sur un jeu de données test représentatif de votre activité."
+      }
+    ]
+  },
+  {
     "id": "attaques-par-empoisonnement-de-donnees-securiser-vos-bases-rag",
     "title": "Attaques par empoisonnement de données : sécuriser vos bases RAG",
     "category": "Cybersécurité",
