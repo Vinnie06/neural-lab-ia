@@ -1,0 +1,40 @@
+{
+  "newsletter": {
+    "enabled": true,
+    "title": "Suivez les vidéos quotidiennes & la veille IA",
+    "description": "Chaque jour : 1 actualité IA, 1 nouveau modèle ou 1 alerte sécurité en vidéo courte (TikTok, Instagram, YouTube Shorts & Facebook).",
+    "newsletter_url": "",
+    "newsletter_cta": "S'inscrire à la newsletter gratuite"
+  },
+  "social_links": [
+    {
+      "label": "▶ YouTube Shorts",
+      "url": "https://www.youtube.com/channel/UC94QGgTPn6aX-l_HzN9wdlw"
+    },
+    {
+      "label": "📸 Instagram @d3v_t3ch",
+      "url": "https://www.instagram.com/d3v_t3ch/"
+    },
+    {
+      "label": "🎵 TikTok @v1nnie6",
+      "url": "https://www.tiktok.com/@v1nnie6"
+    },
+    {
+      "label": "📘 Page Facebook Neural Lab IA",
+      "url": "https://www.facebook.com/profile.php?id=61598060900994"
+    },
+    {
+      "label": "🔧 Blog Fixit-Vinnie",
+      "url": "https://fixit-vinnie.vercel.app/"
+    }
+  ],
+  "partner_tools": [
+    {
+      "enabled": false,
+      "title": "Hébergement & Outils IA recommandés",
+      "description": "Ajoutez ici vos liens affiliés vérifiés (Make, VPN, hébergeur, outils IA) puis passez enabled à true.",
+      "cta": "Découvrir l'outil",
+      "url": "https://www.make.com/"
+    }
+  ]
+}

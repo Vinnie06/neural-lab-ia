@@ -428,6 +428,15 @@ def main() -> int:
         run_step([py_exe, str(AUDIT_SCRIPT)], ROOT)
         log(f"Article validé & audité (0 faille) : « {article['title']} » ({len(updated)} articles au total)")
 
+        # 3b. Synchroniser automatiquement dans le Second Cerveau Obsidian (si disponible)
+        try:
+            if str(ROOT.parent) not in sys.path:
+                sys.path.insert(0, str(ROOT.parent))
+            import obsidian_sync as _obs
+            _obs.sync_all()
+        except Exception:
+            pass
+
         # 4. Publication GitHub Pages
         if not args.no_push:
             if not gh_token:

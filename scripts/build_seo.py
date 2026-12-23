@@ -26,15 +26,58 @@ def esc(val) -> str:
 
 def badge_class(cat: str) -> str:
     c = (cat or "").lower()
-    if "agent" in c:
-        return "badge badge-agents"
-    if "cyber" in c or "sécur" in c:
+    if "danger" in c or "risque" in c or "cyber" in c or "sécur" in c:
         return "badge badge-cyber"
+    if "actualit" in c or "agent" in c:
+        return "badge badge-agents"
+    if "nouveaut" in c or "modèle" in c or "modele" in c:
+        return "badge badge-models"
     if "prompt" in c:
         return "badge badge-prompts"
-    if "modèle" in c or "modele" in c:
-        return "badge badge-models"
     return "badge badge-tips"
+
+
+def render_monetization_block() -> str:
+    """Rend le bloc réseaux sociaux / newsletter / recommandations partenaires (100 % CSP strict, zéro style inline)."""
+    cfg_path = ROOT / "data" / "monetization.json"
+    if not cfg_path.exists():
+        return ""
+    try:
+        cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+    except Exception:
+        return ""
+    parts = []
+    nl = cfg.get("newsletter") or {}
+    socials = cfg.get("social_links") or []
+    if nl.get("enabled"):
+        btns = []
+        if nl.get("newsletter_url"):
+            btns.append(
+                f'<a class="btn btn-sm btn-primary" href="{esc(nl["newsletter_url"])}" target="_blank" rel="noopener noreferrer">'
+                f'✉ {esc(nl.get("newsletter_cta", "Newsletter gratuite"))}</a>'
+            )
+        for s in socials:
+            if s.get("url") and s.get("label"):
+                btns.append(
+                    f'<a class="btn btn-sm" href="{esc(s["url"])}" target="_blank" rel="noopener noreferrer">{esc(s["label"])}</a>'
+                )
+        parts.append(
+            '        <div class="callout callout-tip">\n'
+            f'          <div class="callout-title">🚀 {esc(nl.get("title", "Suivez Neural Lab IA"))}</div>\n'
+            f'          <p>{esc(nl.get("description", ""))}</p>\n'
+            f'          <div class="nav-actions">{" ".join(btns)}</div>\n'
+            '        </div>'
+        )
+    for tool in cfg.get("partner_tools") or []:
+        if tool.get("enabled") and tool.get("url"):
+            parts.append(
+                '        <div class="callout callout-info">\n'
+                f'          <div class="callout-title">⭐ {esc(tool.get("title", "Outil recommandé"))}</div>\n'
+                f'          <p>{esc(tool.get("description", ""))}</p>\n'
+                f'          <div class="nav-actions"><a class="btn btn-sm btn-primary" href="{esc(tool["url"])}" target="_blank" rel="noopener noreferrer sponsored">{esc(tool.get("cta", "Découvrir"))}</a></div>\n'
+                '        </div>'
+            )
+    return "\n".join(parts)
 
 
 def format_date_fr(iso: str) -> str:
@@ -255,6 +298,7 @@ def render_article_html(art: dict, all_articles: list[dict]) -> str:
 
       <div class="reader-body">
 {chr(10).join(blocks_html)}
+{render_monetization_block()}
       </div>
     </article>
 
