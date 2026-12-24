@@ -6,7 +6,14 @@
     <atom:link href="https://vinnie06.github.io/neural-lab-ia/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides pratiques IA, prompts prêts à copier, comparatif modèles LLM, agents IA MCP et cybersécurité IA en français.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:27:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:20:01 +0000</lastBuildDate>
+    <item>
+      <title>Centre de défense IA à Rennes : enjeux et impact pour la cybersécurité</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/centre-de-defense-ia-a-rennes-enjeux-et-impact-pour-la-cybersecurite.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/centre-de-defense-ia-a-rennes-enjeux-et-impact-pour-la-cybersecurite.html</guid>
+      <category>Actualité IA</category>
+      <description>Décryptage du nouveau centre international de défense IA à Rennes. Découvrez son impact concret sur la sécurité des entreprises et la souveraineté technologique.</description>
+    </item>
     <item>
       <title>Arnaques aux deepfakes et voix clonées : la menace invisible de 2026</title>
       <link>https://vinnie06.github.io/neural-lab-ia/articles/arnaques-aux-deepfakes-et-voix-clonees-la-menace-invisible-de-2026.html</link>

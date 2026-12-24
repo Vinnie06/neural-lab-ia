@@ -6,6 +6,7 @@
 
 ## Articles publiés
 
+- [Centre de défense IA à Rennes : enjeux et impact pour la cybersécurité](https://vinnie06.github.io/neural-lab-ia/articles/centre-de-defense-ia-a-rennes-enjeux-et-impact-pour-la-cybersecurite.html) — Actualité IA (Intermédiaire) : Décryptage du nouveau centre international de défense IA à Rennes. Découvrez son impact concret sur la sécurité des entreprises et la souveraineté technologique.
 - [Arnaques aux deepfakes et voix clonées : la menace invisible de 2026](https://vinnie06.github.io/neural-lab-ia/articles/arnaques-aux-deepfakes-et-voix-clonees-la-menace-invisible-de-2026.html) — Dangers IA (Débutant) : Enquête sur l'explosion des fraudes par deepfake et clonage vocal en 2026. Découvrez les risques réels et 5 réflexes immédiats pour vous protéger.
 - [Muse Video 2 de Meta : Générez des vidéos réalistes gratuitement](https://vinnie06.github.io/neural-lab-ia/articles/muse-video-2-de-meta-generez-des-videos-realistes-gratuitement.html) — Nouveautés IA (Intermédiaire) : Découvrez Muse Video 2, le nouveau modèle de Meta qui repousse les limites du réalisme en génération vidéo par IA. Cas d'usage pratiques et prompt inclus.
 - [Mistral 5 : décryptage du nouveau vent de l'IA européenne](https://vinnie06.github.io/neural-lab-ia/articles/mistral-5-decryptage-du-nouveau-vent-de-l-ia-europeenne.html) — Actualité IA (Intermédiaire) : Découvrez Mistral 5 et la nouvelle rafale de nouveautés de Mistral AI. Ce que ça change concrètement pour les entreprises et comment en tirer parti dès aujourd'hui.

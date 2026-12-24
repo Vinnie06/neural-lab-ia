@@ -1,5 +1,65 @@
 [
   {
+    "id": "centre-de-defense-ia-a-rennes-enjeux-et-impact-pour-la-cybersecurite",
+    "title": "Centre de défense IA à Rennes : enjeux et impact pour la cybersécurité",
+    "category": "Actualité IA",
+    "level": "Intermédiaire",
+    "readMinutes": 3,
+    "date": "2026-12-24",
+    "author": "Vincent · Neural Lab",
+    "featured": false,
+    "tags": [
+      "Actualité IA",
+      "Cybersécurité",
+      "Défense",
+      "Souveraineté"
+    ],
+    "summary": "Décryptage du nouveau centre international de défense IA à Rennes. Découvrez son impact concret sur la sécurité des entreprises et la souveraineté technologique.",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "L'annonce récente du lancement d'un centre international de défense basé à Rennes marque un tournant géopolitique et technologique majeur pour la France et l'Europe. Dans un contexte où les cyberattaques automatisées et les menaces hybrides exploitant l'intelligence artificielle se multiplient, cette initiative vise à structurer une réponse souveraine et collaborative. Pour les entreprises comme pour les acteurs institutionnels, ce positionnement stratégique redéfinit les standards de sécurité et offre de nouvelles perspectives pour sécuriser les infrastructures critiques face aux usages malveillants des modèles de langage et des agents autonomes."
+      },
+      {
+        "type": "heading",
+        "text": "Ce que change ce centre de défense IA pour les entreprises et les particuliers"
+      },
+      {
+        "type": "paragraph",
+        "text": "La création de ce pôle d'excellence à Rennes n'est pas seulement un projet militaire ou régalien : elle irrigue tout l'écosystème technologique européen. En mutualisant la recherche sur la robustesse des modèles, la détection des deepfakes géopolitiques et la protection contre le vol de données sensibles, le centre pose les bases d'une conformité accrue. Voici les impacts concrets de cette dynamique sur le terrain :"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Renforcement des exigences de conformité pour les fournisseurs de solutions IA opérant en Europe.",
+          "Accélération du transfert de technologies de double usage (civil et militaire) vers la cybersécurité des entreprises privées.",
+          "Création de référentiels communs pour auditer la fiabilité des algorithmes face aux tentatives d'empoisonnement de données ou d'injections de prompts.",
+          "Emergence de nouveaux standards de traçabilité pour certifier l'origine des contenus et contrer la désinformation de masse."
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "security",
+        "title": "Vigilance face aux risques géopolitiques et industriels",
+        "text": "L'essor de centres de défense spécialisés rappelle que l'IA est un vecteur critique. Veillez à auditer régulièrement vos chaînes d'approvisionnement en logiciels tiers (notamment les API distantes) pour éviter toute fuite de données sensibles vers des juridictions non sécurisées."
+      },
+      {
+        "type": "heading",
+        "text": "Comment aligner votre organisation sur ces nouveaux standards de sécurité"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pour anticiper les futures régulations et se prémunir contre les cybermenaces dopées à l'IA, les RSSI et les développeurs doivent intégrer dès aujourd'hui des pratiques de red-teaming automatisé. L'utilisation de prompts d'audit stricts permet de tester la résilience de vos applications avant leur mise en production."
+      },
+      {
+        "type": "prompt",
+        "label": "Prompt d'audit de vulnérabilité IA pour vos applications",
+        "model": "Claude 3.5 Sonnet / GPT-4o",
+        "text": "Agis en tant qu'expert en cybersécurité offensive spécialisé dans l'intelligence artificielle. Analyse la description de notre architecture technique suivante [Insérer votre description ici] et identifie les 3 vulnérabilités critiques les plus probables liées à l'injection de prompt, à l'extraction de données d'entraînement ou aux contournements de garde-fous. Propose pour chacune une correction technique concrète et actionnable."
+      }
+    ]
+  },
+  {
     "id": "arnaques-aux-deepfakes-et-voix-clonees-la-menace-invisible-de-2026",
     "title": "Arnaques aux deepfakes et voix clonées : la menace invisible de 2026",
     "category": "Dangers IA",
