@@ -6,7 +6,14 @@
     <atom:link href="https://vinnie06.github.io/neural-lab-ia/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides pratiques IA, prompts prêts à copier, comparatif modèles LLM, agents IA MCP et cybersécurité IA en français.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:20:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:21:16 +0000</lastBuildDate>
+    <item>
+      <title>Claude Sonnet 5.6 gratuit : découvrez les nouveautés et comment l&#x27;utiliser</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/claude-sonnet-5-6-gratuit-decouvrez-les-nouveautes-et-comment-l-util.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/claude-sonnet-5-6-gratuit-decouvrez-les-nouveautes-et-comment-l-util.html</guid>
+      <category>Nouveautés IA</category>
+      <description>Découvrez Claude Sonnet 5.6, le nouveau modèle d&#x27;Anthropic désormais accessible gratuitement. Explorez ses cas d&#x27;usage pratiques et un prompt exclusif.</description>
+    </item>
     <item>
       <title>Centre de défense IA à Rennes : enjeux et impact pour la cybersécurité</title>
       <link>https://vinnie06.github.io/neural-lab-ia/articles/centre-de-defense-ia-a-rennes-enjeux-et-impact-pour-la-cybersecurite.html</link>

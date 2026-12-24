@@ -1,5 +1,61 @@
 [
   {
+    "id": "claude-sonnet-5-6-gratuit-decouvrez-les-nouveautes-et-comment-l-util",
+    "title": "Claude Sonnet 5.6 gratuit : découvrez les nouveautés et comment l'utiliser",
+    "category": "Nouveautés IA",
+    "level": "Débutant",
+    "readMinutes": 3,
+    "date": "2026-12-24",
+    "author": "Vincent · Neural Lab",
+    "featured": false,
+    "tags": [
+      "Claude Sonnet 5.6",
+      "Anthropic",
+      "Intelligence Artificielle",
+      "Nouveautés IA"
+    ],
+    "summary": "Découvrez Claude Sonnet 5.6, le nouveau modèle d'Anthropic désormais accessible gratuitement. Explorez ses cas d'usage pratiques et un prompt exclusif.",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "L'écosystème de l'intelligence artificielle franchit une nouvelle étape avec l'arrivée de Claude Sonnet 5.6. Désormais déployé comme modèle par défaut sur le plan gratuit d'Anthropic, cette mise à jour majeure vient bouleverser les standards du marché en combinant une vitesse d'exécution accrue, une précision chirurgicale en programmation et une gestion contextuelle affinée. Pour les développeurs, rédacteurs et chefs de projet, cet outil représente un levier de productivité immédiat, sans nécessiter d'abonnement payant."
+      },
+      {
+        "type": "heading",
+        "text": "Quels sont les cas d'usage pratiques immédiats avec Claude Sonnet 5.6 ?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Audit de code complexe : analyse instantanée de scripts Python ou de composants React pour détecter les failles de sécurité.",
+          "Synthèse documentaire avancée : traitement de rapports techniques volumineux avec restitution structurée sous forme de tableaux.",
+          "Génération de contenu technique : rédaction de documentation API claire et exempte de jargon inutile.",
+          "Résolution de bugs logiques : suggestions de corrections optimisées pour des algorithmes récalcitrants."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Exploiter tout le potentiel du modèle avec un prompt expert"
+      },
+      {
+        "type": "prompt",
+        "label": "Prompt d'audit et d'optimisation de code",
+        "model": "Claude Sonnet 5.6",
+        "text": "Agis en tant qu'expert en architecture logicielle et cybersécurité. Analyse le code source ci-dessous. Identifie les goulots d'étranglement de performance, les vulnérabilités de sécurité potentielles et propose une version refactorisée, propre et commentée en français.\n\n[Insérer votre code ici]"
+      },
+      {
+        "type": "heading",
+        "text": "Conseils pour tirer le meilleur parti de cette version gratuite"
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Astuce de productivité",
+        "text": "Bien que le modèle soit accessible gratuitement, veillez à structurer vos requêtes en découpant vos projets en sous-tâches. Claude Sonnet 5.6 gère remarquablement bien les instructions séquentielles, ce qui vous permettra d'obtenir des résultats précis du premier coup tout en préservant vos quotas d'utilisation."
+      }
+    ]
+  },
+  {
     "id": "centre-de-defense-ia-a-rennes-enjeux-et-impact-pour-la-cybersecurite",
     "title": "Centre de défense IA à Rennes : enjeux et impact pour la cybersécurité",
     "category": "Actualité IA",
