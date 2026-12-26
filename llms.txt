@@ -6,6 +6,7 @@
 
 ## Articles publiés
 
+- [Fraude aux hypertrucages : comment contrer l'explosion des deepfakes en 2026](https://vinnie06.github.io/neural-lab-ia/articles/fraude-aux-hypertrucages-comment-contrer-l-explosion-des-deepfakes-e.html) — Dangers IA (Intermédiaire) : Enquête sur l'explosion des fraudes par deepfakes en 2026. Découvrez les risques réels et 5 réflexes immédiats pour vous protéger des arnaques vocales et visuelles.
 - [Claude Sonnet 5.6 gratuit : découvrez les nouveautés et comment l'utiliser](https://vinnie06.github.io/neural-lab-ia/articles/claude-sonnet-5-6-gratuit-decouvrez-les-nouveautes-et-comment-l-util.html) — Nouveautés IA (Débutant) : Découvrez Claude Sonnet 5.6, le nouveau modèle d'Anthropic désormais accessible gratuitement. Explorez ses cas d'usage pratiques et un prompt exclusif.
 - [Centre de défense IA à Rennes : enjeux et impact pour la cybersécurité](https://vinnie06.github.io/neural-lab-ia/articles/centre-de-defense-ia-a-rennes-enjeux-et-impact-pour-la-cybersecurite.html) — Actualité IA (Intermédiaire) : Décryptage du nouveau centre international de défense IA à Rennes. Découvrez son impact concret sur la sécurité des entreprises et la souveraineté technologique.
 - [Arnaques aux deepfakes et voix clonées : la menace invisible de 2026](https://vinnie06.github.io/neural-lab-ia/articles/arnaques-aux-deepfakes-et-voix-clonees-la-menace-invisible-de-2026.html) — Dangers IA (Débutant) : Enquête sur l'explosion des fraudes par deepfake et clonage vocal en 2026. Découvrez les risques réels et 5 réflexes immédiats pour vous protéger.

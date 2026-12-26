@@ -1,5 +1,70 @@
 [
   {
+    "id": "fraude-aux-hypertrucages-comment-contrer-l-explosion-des-deepfakes-e",
+    "title": "Fraude aux hypertrucages : comment contrer l'explosion des deepfakes en 2026",
+    "category": "Dangers IA",
+    "level": "Intermédiaire",
+    "readMinutes": 3,
+    "date": "2026-12-26",
+    "author": "Vincent · Neural Lab",
+    "featured": false,
+    "tags": [
+      "Dangers IA",
+      "Deepfakes",
+      "Cybersécurité",
+      "Arnaques IA"
+    ],
+    "summary": "Enquête sur l'explosion des fraudes par deepfakes en 2026. Découvrez les risques réels et 5 réflexes immédiats pour vous protéger des arnaques vocales et visuelles.",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "L'année 2026 marque un tournant critique dans la cybersécurité avec une explosion spectaculaire de la fraude aux hypertrucages et deepfakes. Portée par des outils de synthèse générative de plus en plus accessibles, la criminalité organisée ne cible plus seulement les grandes multinationales, mais touche désormais directement les PME et les particuliers. Face à des escroqueries capables d'imiter à la perfection la voix d'un proche ou l'apparence d'un dirigeant en visioconférence, la vigilance humaine ne suffit plus. Une enquête pédagogique s'impose pour comprendre ces menaces et adopter les bons réflexes."
+      },
+      {
+        "type": "heading",
+        "text": "Comprendre la menace des deepfakes ciblés"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les attaques par deepfake ne relèvent plus de la science-fiction. Quelques secondes d'un extrait audio capturé sur les réseaux sociaux suffisent à un algorithme malveillant pour cloner une voix avec une précision redoutable. Les escrocs utilisent ces technologies lors d'appels urgents, simulant un enlèvement, un accident ou un ordre de virement exceptionnel validé par un supérieur hiérarchique. La sophistication de ces fraudes repose sur l'exploitation de la confiance et de la panique, court-circuitant l'analyse rationnelle des victimes."
+      },
+      {
+        "type": "heading",
+        "text": "5 réflexes immédiats pour se protéger des arnaques aux deepfakes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Instaurez un mot de passe secret ou une phrase de validation convenue à l'avance avec vos proches et collaborateurs pour toute situation d'urgence financière.",
+          "Raccrochez systématiquement et rappelez votre interlocuteur sur son numéro officiel ou habituel si vous recevez une demande suspecte.",
+          "Méfiez-vous des demandes de virements urgents contournant les circuits de validation habituels de votre entreprise.",
+          "Observez les micro-anomalies visuelles lors d'une visioconférence : clignements d'yeux anormaux, synchronisation labiale imparfaite ou artefacts autour du visage.",
+          "Limitez l'exposition publique de votre voix et de votre visage en ajustant la confidentialité de vos profils sur les réseaux sociaux."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Auditer ses procédures internes face aux risques d'hypertrucages"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pour les professionnels, la mise en place d'un protocole de vérification rigoureux est devenue une urgence absolue. Il est indispensable de tester la résistance de ses équipes face à ces nouvelles formes d'ingénierie sociale dopées à l'intelligence artificielle."
+      },
+      {
+        "type": "prompt",
+        "label": "Prompt de simulation de crise 'Red-Team' pour entreprise",
+        "model": "ChatGPT / Claude",
+        "text": "Agis en expert en cybersécurité et ingénierie sociale. Rédige un scénario de simulation de crise interne pour une PME, basé sur un faux appel audio par deepfake du directeur financier demandant un virement urgent. Détaille les étapes du piège et les failles humaines probables à surveiller pour sensibiliser nos équipes."
+      },
+      {
+        "type": "callout",
+        "variant": "security",
+        "title": "Alerte Sécurité Maximale",
+        "text": "Aucun canal de communication en temps réel (audio ou vidéo) ne doit désormais être considéré comme authentique par défaut s'il implique un transfert de fonds ou la transmission de données sensibles. Exigez toujours une double validation par un canal asynchrone sécurisé."
+      }
+    ]
+  },
+  {
     "id": "claude-sonnet-5-6-gratuit-decouvrez-les-nouveautes-et-comment-l-util",
     "title": "Claude Sonnet 5.6 gratuit : découvrez les nouveautés et comment l'utiliser",
     "category": "Nouveautés IA",

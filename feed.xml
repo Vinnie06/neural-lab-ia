@@ -6,7 +6,14 @@
     <atom:link href="https://vinnie06.github.io/neural-lab-ia/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides pratiques IA, prompts prêts à copier, comparatif modèles LLM, agents IA MCP et cybersécurité IA en français.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:21:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:56:17 +0000</lastBuildDate>
+    <item>
+      <title>Fraude aux hypertrucages : comment contrer l&#x27;explosion des deepfakes en 2026</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/fraude-aux-hypertrucages-comment-contrer-l-explosion-des-deepfakes-e.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/fraude-aux-hypertrucages-comment-contrer-l-explosion-des-deepfakes-e.html</guid>
+      <category>Dangers IA</category>
+      <description>Enquête sur l&#x27;explosion des fraudes par deepfakes en 2026. Découvrez les risques réels et 5 réflexes immédiats pour vous protéger des arnaques vocales et visuelles.</description>
+    </item>
     <item>
       <title>Claude Sonnet 5.6 gratuit : découvrez les nouveautés et comment l&#x27;utiliser</title>
       <link>https://vinnie06.github.io/neural-lab-ia/articles/claude-sonnet-5-6-gratuit-decouvrez-les-nouveautes-et-comment-l-util.html</link>
