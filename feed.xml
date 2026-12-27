@@ -6,7 +6,14 @@
     <atom:link href="https://vinnie06.github.io/neural-lab-ia/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides pratiques IA, prompts prêts à copier, comparatif modèles LLM, agents IA MCP et cybersécurité IA en français.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:56:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:59:56 +0000</lastBuildDate>
+    <item>
+      <title>Microsoft Ignite 2026 : Copilot Workspaces et le futur de l&#x27;IA au travail</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/microsoft-ignite-2026-copilot-workspaces-et-le-futur-de-l-ia-au-trav.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/microsoft-ignite-2026-copilot-workspaces-et-le-futur-de-l-ia-au-trav.html</guid>
+      <category>Actualité IA</category>
+      <description>Découvrez les annonces majeures de Microsoft Ignite 2026, l&#x27;impact concret de Copilot Workspaces sur votre productivité et comment en tirer parti dès aujourd&#x27;hui.</description>
+    </item>
     <item>
       <title>Fraude aux hypertrucages : comment contrer l&#x27;explosion des deepfakes en 2026</title>
       <link>https://vinnie06.github.io/neural-lab-ia/articles/fraude-aux-hypertrucages-comment-contrer-l-explosion-des-deepfakes-e.html</link>

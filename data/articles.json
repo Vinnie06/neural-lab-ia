@@ -1,5 +1,60 @@
 [
   {
+    "id": "microsoft-ignite-2026-copilot-workspaces-et-le-futur-de-l-ia-au-trav",
+    "title": "Microsoft Ignite 2026 : Copilot Workspaces et le futur de l'IA au travail",
+    "category": "Actualité IA",
+    "level": "Intermédiaire",
+    "readMinutes": 3,
+    "date": "2026-12-27",
+    "author": "Vincent · Neural Lab",
+    "featured": false,
+    "tags": [
+      "Microsoft Ignite",
+      "Copilot Workspaces",
+      "Actualité IA",
+      "Productivité",
+      "Agents IA"
+    ],
+    "summary": "Découvrez les annonces majeures de Microsoft Ignite 2026, l'impact concret de Copilot Workspaces sur votre productivité et comment en tirer parti dès aujourd'hui.",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "L'édition 2026 de la conférence Microsoft Ignite a marqué un tournant décisif dans l'intégration de l'intelligence artificielle au sein des environnements professionnels. Loin des simples assistants conversationnels, Microsoft a introduit des outils orientés vers la collaboration synchrone et asynchrone, incarnés principalement par Copilot Workspaces. Cette évolution transforme radicalement la manière dont les équipes gèrent leurs projets, rédigent du code et analysent des données au quotidien."
+      },
+      {
+        "type": "heading",
+        "text": "Ce que change concrètement Copilot Workspaces pour les entreprises"
+      },
+      {
+        "type": "paragraph",
+        "text": "Jusqu'à présent, les interactions avec l'IA restaient majoritairement solitaires et cloisonnées dans une fenêtre de chat. Avec Workspaces, l'intelligence artificielle devient un co-pilote de projet partagé capable de comprendre le contexte organisationnel global. Pour les entreprises, cela se traduit par une réduction drastique des frictions dans la gestion de projets complexes, l'unification des sources documentaires et une automatisation accrue des tâches répétitives."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Planification collaborative en temps réel avec des agents IA intégrés aux boucles de travail",
+          "Génération et revue de code automatisée directement connectée aux dépôts de l'équipe",
+          "Synthèse instantanée des réunions et des documents dispersés sur Microsoft 365",
+          "Gouvernance renforcée et contrôle strict des accès aux données sensibles par l'IA"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Comment en tirer parti dès aujourd'hui dans vos flux de travail"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pour préparer vos équipes à cette transition et maximiser l'efficacité de ces nouveaux espaces de travail, il est indispensable de structurer dès maintenant vos instructions et vos contextes métiers. L'utilisation de prompts orientés rôles et contextes permettra à vos collaborateurs de déléguer efficacement les tâches à forte valeur ajoutée."
+      },
+      {
+        "type": "prompt",
+        "label": "Prompt de cadrage de projet pour Copilot Workspaces",
+        "model": "Microsoft Copilot / GPT-4",
+        "text": "Agis en tant que Chef de Projet Senior. À partir des documents partagés dans cet espace de travail pour le projet [Nom du Projet], génère un plan d'action structuré en 3 phases, identifie les 3 principaux risques techniques et assigne des objectifs clairs pour les deux prochaines semaines."
+      }
+    ]
+  },
+  {
     "id": "fraude-aux-hypertrucages-comment-contrer-l-explosion-des-deepfakes-e",
     "title": "Fraude aux hypertrucages : comment contrer l'explosion des deepfakes en 2026",
     "category": "Dangers IA",
