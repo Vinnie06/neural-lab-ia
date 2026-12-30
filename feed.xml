@@ -6,7 +6,14 @@
     <atom:link href="https://vinnie06.github.io/neural-lab-ia/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides pratiques IA, prompts prêts à copier, comparatif modèles LLM, agents IA MCP et cybersécurité IA en français.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:00:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:00:11 +0000</lastBuildDate>
+    <item>
+      <title>Fraude par deepfake en France : hausse de 90 % et réflexes de défense</title>
+      <link>https://vinnie06.github.io/neural-lab-ia/articles/fraude-par-deepfake-en-france-hausse-de-90-et-reflexes-de-defense.html</link>
+      <guid isPermaLink="true">https://vinnie06.github.io/neural-lab-ia/articles/fraude-par-deepfake-en-france-hausse-de-90-et-reflexes-de-defense.html</guid>
+      <category>Dangers IA</category>
+      <description>La fraude par deepfake a bondi de 90 % en France. Enquête pédagogique sur cette cybermenace et 5 réflexes immédiats pour protéger votre entreprise et vos données.</description>
+    </item>
     <item>
       <title>Générateur d’image IA gratuit : comment Gemini surclasse la concurrence</title>
       <link>https://vinnie06.github.io/neural-lab-ia/articles/generateur-dimage-ia-gratuit-comment-gemini-surclasse-la-concurrence.html</link>

@@ -1,5 +1,62 @@
 [
   {
+    "id": "fraude-par-deepfake-en-france-hausse-de-90-et-reflexes-de-defense",
+    "title": "Fraude par deepfake en France : hausse de 90 % et réflexes de défense",
+    "category": "Dangers IA",
+    "level": "Intermédiaire",
+    "readMinutes": 3,
+    "date": "2026-12-30",
+    "author": "Vincent · Neural Lab",
+    "featured": false,
+    "tags": [
+      "Dangers IA",
+      "Deepfake",
+      "Cybersécurité",
+      "Arnaques"
+    ],
+    "summary": "La fraude par deepfake a bondi de 90 % en France. Enquête pédagogique sur cette cybermenace et 5 réflexes immédiats pour protéger votre entreprise et vos données.",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "L'année 2026 marque un tournant redoutable dans le paysage de la cybercriminalité. Selon les derniers chiffres du secteur, la fraude par deepfake a bondi de 90 % en France, s'imposant comme l'arme de prédilection des escrocs modernes. Falsification de visages en temps réel lors de visioconférences, clonage vocal ultra-réaliste à partir de quelques secondes d'audio publiées sur les réseaux sociaux : la menace n'est plus théorique. Elle cible directement les dirigeants, les services financiers et les collaborateurs. Face à ce raz-de-marée technologique, comment identifier les signaux faibles et immuniser son organisation ?"
+      },
+      {
+        "type": "heading",
+        "text": "Anatomie d'une arnaque aux hypertrucages : comment les cybercriminels opèrent"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les attaques ne reposent plus seulement sur des e-mails de phishing maladroits. Les fraudeurs utilisent des agents IA autonomes pour collecter des échantillons de voix et d'images de leurs cibles. Ils orchestrent ensuite des scénarios d'urgence : un faux PDG exigeant un virement immédiat et confidentiel, ou un prétendu directeur informatique demandant des accès réseau. La manipulation psychologique, combinée à un réalisme audiovisuel saisissant, court-circuite la vigilance humaine."
+      },
+      {
+        "type": "heading",
+        "text": "5 réflexes concrets pour se protéger immédiatement des deepfakes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Instaurer un protocole d'authentification hors-bande : toute demande de virement ou de modification de données sensibles doit être validée via un canal secondaire sécurisé préétabli.",
+          "Réduire son empreinte numérique vocale et visuelle : limiter la diffusion publique de vidéos et d'enregistrements audio de haute qualité sur les réseaux sociaux professionnels.",
+          "Sensibiliser les équipes aux micro-anomalies : former les collaborateurs à repérer les incohérences visuelles (clignements de yeux anormaux, textures de peau lissées) et les ruptures de ton vocal.",
+          "Mettre en place un mot de passe ou un code secret vocal partagé au sein du comité de direction pour authentifier les appels d'urgence.",
+          "Auditer régulièrement les processus de validation financière pour interdire tout paiement exécuté sur la seule base d'un ordre verbal, même s'il provient de la hiérarchie."
+        ]
+      },
+      {
+        "type": "prompt",
+        "label": "Prompt de sensibilisation anti-deepfake pour vos équipes",
+        "model": "Tous modèles LLM",
+        "text": "Agis en expert en cybersécurité et génie social. Rédige un mémo interne court, percutant et pédagogique (150 mots maximum) à destination de mes collaborateurs pour leur expliquer comment repérer une tentative d'arnaque par deepfake vocal ou visuel, et quel protocole de double validation appliquer immédiatement en cas de doute."
+      },
+      {
+        "type": "callout",
+        "variant": "security",
+        "title": "Alerte Sécurité - Urgence Organisationnelle",
+        "text": "Aucun système de sécurité technique ne remplacera la mise en place d'une gouvernance stricte. Si un supérieur vous appelle en urgence pour un ordre inhabituel, interrompez l'échange et rappelez-le via son numéro officiel enregistré dans votre répertoire interne."
+      }
+    ]
+  },
+  {
     "id": "generateur-dimage-ia-gratuit-comment-gemini-surclasse-la-concurrence",
     "title": "Générateur d’image IA gratuit : comment Gemini surclasse la concurrence",
     "category": "Nouveautés IA",
