@@ -6,6 +6,7 @@
 
 ## Articles publiés
 
+- [Installer un ChatGPT chez soi en local sur PC et Mac : la méthode](https://vinnie06.github.io/neural-lab-ia/articles/installer-un-chatgpt-chez-soi-en-local-sur-pc-et-mac-la-methode.html) — Modèles IA (Intermédiaire) : Découvrez comment installer un ChatGPT entièrement local sur votre PC ou Mac. Dites adieu au cloud, protégez vos données et profitez de l'IA hors ligne.
 - [Fraude par deepfake en France : hausse de 90 % et réflexes de défense](https://vinnie06.github.io/neural-lab-ia/articles/fraude-par-deepfake-en-france-hausse-de-90-et-reflexes-de-defense.html) — Dangers IA (Intermédiaire) : La fraude par deepfake a bondi de 90 % en France. Enquête pédagogique sur cette cybermenace et 5 réflexes immédiats pour protéger votre entreprise et vos données.
 - [Générateur d’image IA gratuit : comment Gemini surclasse la concurrence](https://vinnie06.github.io/neural-lab-ia/articles/generateur-dimage-ia-gratuit-comment-gemini-surclasse-la-concurrence.html) — Nouveautés IA (Débutant) : Découvrez le comparatif des meilleurs générateurs d'images IA gratuits de fin 2026. Pourquoi Google Gemini s'impose comme le leader incontesté.
 - [Microsoft Ignite 2026 : Copilot Workspaces et le futur de l'IA au travail](https://vinnie06.github.io/neural-lab-ia/articles/microsoft-ignite-2026-copilot-workspaces-et-le-futur-de-l-ia-au-trav.html) — Actualité IA (Intermédiaire) : Découvrez les annonces majeures de Microsoft Ignite 2026, l'impact concret de Copilot Workspaces sur votre productivité et comment en tirer parti dès aujourd'hui.

@@ -1,5 +1,71 @@
 [
   {
+    "id": "installer-un-chatgpt-chez-soi-en-local-sur-pc-et-mac-la-methode",
+    "title": "Installer un ChatGPT chez soi en local sur PC et Mac : la méthode",
+    "category": "Modèles IA",
+    "level": "Intermédiaire",
+    "readMinutes": 3,
+    "date": "2026-12-31",
+    "author": "Vincent · Neural Lab",
+    "featured": false,
+    "tags": [
+      "Modèles IA",
+      "Ollama",
+      "ChatGPT local",
+      "Confidentialité",
+      "Tutoriel"
+    ],
+    "summary": "Découvrez comment installer un ChatGPT entièrement local sur votre PC ou Mac. Dites adieu au cloud, protégez vos données et profitez de l'IA hors ligne.",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "La dépendance au cloud pour faire tourner nos assistants conversationnels pose de vrais défis en matière de confidentialité et de souveraineté des données. Fin 2026, la démocratisation des modèles ouverts permet enfin à tout un chacun d'installer sa propre alternative à ChatGPT directement sur sa machine personnelle, qu'il s'agisse d'un PC sous Windows, Linux ou d'un Mac Apple Silicon. Cette approche garantit une confidentialité totale, zéro abonnement mensuel et la possibilité de dialoguer avec votre IA même sans connexion internet."
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi basculer vers un modèle IA local ?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Confidentialité absolue : vos prompts et documents ne quittent jamais votre disque dur.",
+          "Disponibilité permanente : aucun serveur distant saturé, l'IA fonctionne hors ligne.",
+          "Maîtrise financière : zéro frais d'abonnement ou de jetons facturés à l'usage.",
+          "Personnalisation poussée : choix du modèle selon vos besoins précis (code, rédaction, analyse)."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Guide rapide d'installation sur votre ordinateur"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pour mettre en place votre environnement local, l'outil le plus simple et performant reste l'écosystème Ollama couplé à une interface graphique comme Open WebUI. Suivez ces étapes pour configurer votre assistant en moins de dix minutes."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Téléchargez et installez Ollama depuis le site officiel selon votre système d'exploitation.",
+          "Ouvrez votre terminal ou invite de commande et téléchargez un modèle performant, par exemple en tapant 'ollama run llama3' ou 'ollama run qwen2.5'.",
+          "Installez une interface web locale comme Open WebUI via Docker pour retrouver le confort visuel de ChatGPT.",
+          "Connectez votre interface au moteur local pour lancer vos premiers chats hors ligne."
+        ]
+      },
+      {
+        "type": "prompt",
+        "label": "Prompt de test initial",
+        "model": "Modèle Local (ex: Llama 3 / Qwen)",
+        "text": "Bonjour, confirme-moi que tu fonctionnes entièrement en local sur cette machine, sans aucune connexion aux serveurs distants, et présente-moi tes principales capacités."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Optimisation matérielle",
+        "text": "Si vous possédez un Mac avec une puce M1, M2, M3 ou M4, la mémoire unifiée (RAM) fait office de VRAM. Visez au moins 16 Go de mémoire unifiée pour faire tourner confortablement des modèles de 8 à 14 milliards de paramètres de manière fluide."
+      }
+    ]
+  },
+  {
     "id": "fraude-par-deepfake-en-france-hausse-de-90-et-reflexes-de-defense",
     "title": "Fraude par deepfake en France : hausse de 90 % et réflexes de défense",
     "category": "Dangers IA",
