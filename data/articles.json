@@ -1,5 +1,57 @@
 [
   {
+    "id": "piloter-des-agents-ia-avec-nvidia-nemotron-4-super-guide-pratique",
+    "title": "Piloter des Agents IA avec Nvidia Nemotron 4 Super : Guide Pratique",
+    "category": "Conseils",
+    "level": "Intermédiaire",
+    "readMinutes": 3,
+    "date": "2027-01-01",
+    "author": "Vincent · Neural Lab",
+    "featured": false,
+    "tags": [
+      "Agents IA",
+      "Nvidia",
+      "Nemotron",
+      "Prompt Engineering",
+      "Intelligence Artificielle"
+    ],
+    "summary": "Découvrez comment exploiter Nvidia Nemotron 4 Super et les modèles de décision pour structurer et piloter vos agents IA autonomes efficacement.",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "L'écosystème des agents autonomes franchit un cap décisif avec l'arrivée des modèles optimisés pour le raisonnement séquentiel et la prise de décision. Nvidia Nemotron 4 Super et ses variantes de type Decision s'imposent comme des références incontournables pour orchestrer des flux de travail complexes sans perte de contexte."
+      },
+      {
+        "type": "heading",
+        "text": "Comprendre l'architecture de décision pour agents"
+      },
+      {
+        "type": "paragraph",
+        "text": "Contrairement aux grands modèles de langage classiques conçus pour la conversation, les modèles orientés agents sont calibrés pour planifier, exécuter des tâches en boucles et évaluer leurs propres résultats intermédiaires. Pour en tirer le meilleur parti, il est crucial d'adapter la structure de vos prompts système."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Définissez un objectif clair et borné pour chaque agent spécialisé",
+          "Intégrez des étapes de validation explicites avant toute exécution de code ou d'appel API",
+          "Limitez la profondeur de la boucle autonome pour éviter les dérives de raisonnement"
+        ]
+      },
+      {
+        "type": "prompt",
+        "label": "Prompt Cadre d'Orchestration Agentique",
+        "model": "Nvidia Nemotron / Claude / GPT",
+        "text": "Tu es l'agent superviseur d'un système multi-agents. Ton rôle est d'analyser la tâche utilisateur, de la décomposer en sous-tâches atomiques, puis d'attribuer chaque étape à l'outil ou l'agent spécialisé adéquat. Interdiction d'exécuter une action critique sans validation de sécurité préalable."
+      },
+      {
+        "type": "callout",
+        "variant": "security",
+        "title": "Attention aux boucles infinies",
+        "text": "Un agent autonome mal configuré peut consommer l'intégralité de vos quotas API en quelques minutes en s'enfermant dans une boucle de correction d'erreur inefficace. Implémentez toujours un garde-fou strict limitant le nombre d'itérations."
+      }
+    ]
+  },
+  {
     "id": "installer-un-chatgpt-chez-soi-en-local-sur-pc-et-mac-la-methode",
     "title": "Installer un ChatGPT chez soi en local sur PC et Mac : la méthode",
     "category": "Modèles IA",
